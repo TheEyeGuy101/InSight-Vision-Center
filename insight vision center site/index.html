@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>InSight Vision Center — Expert Eye Care in Fresno, CA | Central Valley</title>
+<meta name="description" content="InSight Vision Center provides expert ophthalmology and eye care in Fresno's Central Valley. LASIK, cataracts, glaucoma, dry eye, collagen crosslinking for keratoconus. Services in English, Spanish, Punjabi & Hmong. Call (559) 449-5050."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#071525;--blue:#1a4a8a;--sky:#2e7fcf;--sky-light:#5da3e8;--ice:#d6e8f7;--pale:#eef5fc;--white:#fff;--gray-50:#f8fafb;--gray-100:#f0f4f7;--gray-200:#dde5ed;--gray-400:#94a3b5;--gray-600:#5a6a7d;--text:#1a2535;--gold:#d4a742;--gold-light:#e8c36a;--font-display:'Playfair Display',Georgia,serif;--font-body:'Outfit',system-ui,sans-serif;--radius:10px;--radius-lg:16px;--shadow-sm:0 2px 8px rgba(9,26,42,.06);--shadow-md:0 6px 24px rgba(9,26,42,.08);--shadow-lg:0 16px 48px rgba(9,26,42,.12);--transition:.35s cubic-bezier(.4,0,.2,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--font-body);color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}button{font-family:inherit}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+@keyframes orbit{from{transform:rotate(0deg) translateX(180px) rotate(0deg)}to{transform:rotate(360deg) translateX(180px) rotate(-360deg)}}
+@keyframes orbit2{from{transform:rotate(120deg) translateX(140px) rotate(-120deg)}to{transform:rotate(480deg) translateX(140px) rotate(-480deg)}}
+@keyframes orbit3{from{transform:rotate(240deg) translateX(220px) rotate(-240deg)}to{transform:rotate(600deg) translateX(220px) rotate(-600deg)}}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes ripple{0%{transform:scale(.8);opacity:.6}100%{transform:scale(2.5);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.anim-up{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}.anim-up.visible{opacity:1;transform:translateY(0)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:0 3rem;height:80px;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(221,229,237,.6);transition:var(--transition)}
+nav.scrolled{box-shadow:var(--shadow-md);height:72px}
+.logo-wrap{display:flex;align-items:center;gap:.8rem}
+.logo-img{height:60px;width:auto;transition:var(--transition)}
+nav.scrolled .logo-img{height:48px}
+.logo-text{font-family:var(--font-display);font-size:1.75rem;font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.1;transition:var(--transition)}
+nav.scrolled .logo-text{font-size:1.4rem}
+.logo-text span{color:var(--sky)}
+.logo-sub{font-family:var(--font-body);font-size:.65rem;font-weight:500;color:var(--gray-400);text-transform:uppercase;letter-spacing:.12em;display:block;margin-top:1px}
+.nav-links{display:flex;gap:.15rem;list-style:none}
+.nav-links a{padding:.45rem .75rem;border-radius:8px;font-size:.78rem;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:var(--gray-600);transition:var(--transition);cursor:pointer}
+.nav-links a:hover,.nav-links a.active{color:var(--sky);background:var(--pale)}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.nav-phone{display:flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;color:var(--navy)}
+.nav-phone svg{width:16px;height:16px;stroke:var(--sky);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.4rem;border-radius:8px;font-size:.82rem;font-weight:600;letter-spacing:.02em;border:none;cursor:pointer;transition:var(--transition)}
+.btn-sky{background:var(--sky);color:var(--white)}.btn-sky:hover{background:var(--blue);transform:translateY(-2px);box-shadow:0 6px 20px rgba(46,127,207,.35)}
+.btn-gold{background:var(--gold);color:var(--white)}.btn-gold:hover{background:#c49a35;transform:translateY(-2px);box-shadow:0 6px 20px rgba(212,167,66,.35)}
+.btn-outline-w{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.35)}.btn-outline-w:hover{border-color:var(--sky-light);color:var(--sky-light);background:rgba(46,127,207,.1)}
+.btn-lg{padding:.9rem 2.2rem;font-size:.92rem;border-radius:10px}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:.5rem}.hamburger svg{width:26px;height:26px;stroke:var(--navy);stroke-width:2;fill:none;stroke-linecap:round}
+.mobile-menu{display:none;position:fixed;top:80px;left:0;right:0;bottom:0;background:rgba(255,255,255,.99);backdrop-filter:blur(20px);z-index:999;flex-direction:column;align-items:center;justify-content:flex-start;gap:.5rem;padding-top:2rem;overflow-y:auto}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:1rem;font-weight:500;color:var(--navy);padding:.6rem 2rem;border-radius:8px;transition:var(--transition)}.mobile-menu a:hover{background:var(--pale);color:var(--sky)}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:0 3rem;padding-top:80px;background:linear-gradient(160deg,var(--navy) 0%,#0e2d55 35%,#154275 65%,#1a5090 100%);background-size:300% 300%;animation:gradientShift 15s ease infinite;overflow:hidden}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.35}
+.orb-1{width:600px;height:600px;top:-15%;right:-10%;background:radial-gradient(circle,rgba(46,127,207,.5),transparent 70%);animation:float 8s ease-in-out infinite}
+.orb-2{width:400px;height:400px;bottom:-10%;left:5%;background:radial-gradient(circle,rgba(212,167,66,.25),transparent 70%);animation:float 10s 2s ease-in-out infinite}
+.orb-3{width:300px;height:300px;top:30%;left:40%;background:radial-gradient(circle,rgba(93,163,232,.2),transparent 70%);animation:float 12s 4s ease-in-out infinite}
+.hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(46,127,207,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(46,127,207,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 60% at 50% 50%,black,transparent)}
+.particle{position:absolute;border-radius:50%;background:rgba(93,163,232,.5);pointer-events:none}
+.p1{width:4px;height:4px;top:20%;left:15%;animation:float 6s ease-in-out infinite}
+.p2{width:6px;height:6px;top:60%;left:80%;animation:float 8s 1s ease-in-out infinite}
+.p3{width:3px;height:3px;top:75%;left:25%;animation:float 7s 2s ease-in-out infinite;background:rgba(212,167,66,.4)}
+.p4{width:5px;height:5px;top:35%;left:65%;animation:float 9s 3s ease-in-out infinite}
+.p5{width:3px;height:3px;top:85%;left:55%;animation:float 6s 1.5s ease-in-out infinite;background:rgba(255,255,255,.2)}
+.ripple-ring{position:absolute;border-radius:50%;border:1px solid rgba(46,127,207,.1);animation:ripple 6s linear infinite;pointer-events:none}
+.rr1{width:100px;height:100px;top:30%;right:20%}.rr2{width:80px;height:80px;bottom:25%;left:30%;animation-delay:2s}.rr3{width:120px;height:120px;top:55%;right:35%;animation-delay:4s}
+.hero-content{max-width:1300px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;background:rgba(212,167,66,.15);border:1px solid rgba(212,167,66,.3);padding:.4rem 1.1rem;border-radius:24px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-light);margin-bottom:1.8rem}
+.hero-tag::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--gold-light);animation:pulse 2s infinite}
+.hero h1{font-family:var(--font-body);font-size:clamp(2.6rem,4.8vw,4rem);font-weight:700;line-height:1.15;color:var(--white);margin-bottom:1.5rem}
+.hero h1 strong{font-weight:800;color:var(--sky-light)}
+.hero-sub{font-size:1.05rem;font-weight:300;color:rgba(255,255,255,.65);line-height:1.75;margin-bottom:2.5rem;max-width:520px}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-visual{position:relative;display:flex;justify-content:center;align-items:center}
+.eye-wrapper{position:relative;width:340px;height:340px}
+.eye-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(46,127,207,.15)}
+.eye-ring-2{position:absolute;inset:20px;border-radius:50%;border:1px dashed rgba(46,127,207,.1);animation:spin 50s linear infinite}
+.eye-ring-3{position:absolute;inset:40px;border-radius:50%;border:1px solid rgba(93,163,232,.12);animation:spin 35s linear infinite reverse}
+.eye-iris{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--sky-light),var(--sky),var(--blue));box-shadow:0 0 80px rgba(46,127,207,.5),inset 0 -20px 40px rgba(0,0,0,.2)}
+.eye-pupil{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--navy);box-shadow:inset 0 0 20px rgba(0,0,0,.6)}
+.eye-pupil::after{content:'';position:absolute;top:8px;left:12px;width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.5);filter:blur(2px)}
+.orbit-dot{position:absolute;top:50%;left:50%;border-radius:50%;box-shadow:0 0 12px rgba(93,163,232,.6)}
+.od1{width:8px;height:8px;background:var(--sky-light);animation:orbit 12s linear infinite}
+.od2{width:6px;height:6px;background:var(--gold-light);animation:orbit2 15s linear infinite}
+.od3{width:5px;height:5px;background:rgba(255,255,255,.4);animation:orbit3 18s linear infinite}
+.hero-stats{display:flex;gap:1.5rem;margin-top:3rem}
+.hero-stat{background:rgba(255,255,255,.06);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1rem 1.5rem;text-align:center;transition:var(--transition)}
+.hero-stat:hover{background:rgba(255,255,255,.1);border-color:rgba(93,163,232,.3)}
+.hero-stat-num{font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--gold-light)}
+.hero-stat-label{font-size:.68rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.08em;margin-top:.1rem}
+
+/* SECTIONS */
+.section{padding:6rem 3rem}.section-inner{max-width:1200px;margin:0 auto}
+.section-tag{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--sky);margin-bottom:.6rem;padding:.3rem .8rem;background:var(--pale);border-radius:4px}
+.section-title{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:500;color:var(--navy);line-height:1.2;margin-bottom:.8rem}
+.section-desc{font-size:1rem;color:var(--gray-600);max-width:620px;line-height:1.7;margin-bottom:3rem}
+
+/* SERVICES */
+#services{background:var(--gray-50);position:relative}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.service-card{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--gray-200);transition:var(--transition);position:relative;overflow:hidden;cursor:pointer;display:block}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--sky)}
+.svc-thumb{width:100%;height:140px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.svc-thumb svg{width:100%;height:100%}
+.svc-body{padding:1.4rem 1.6rem 1.6rem}
+.service-card h3{font-family:var(--font-display);font-size:1.12rem;font-weight:600;color:var(--navy);margin-bottom:.4rem}
+.service-card p{font-size:.83rem;color:var(--gray-600);line-height:1.6}
+.svc-arrow{display:inline-flex;align-items:center;gap:.3rem;margin-top:.7rem;font-size:.76rem;font-weight:600;color:var(--sky);opacity:0;transform:translateY(6px);transition:var(--transition)}
+.service-card:hover .svc-arrow{opacity:1;transform:translateY(0)}
+.svc-arrow svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* DOCTORS */
+#doctors{background:linear-gradient(180deg,var(--white) 0%,var(--gray-50) 100%)}
+.doctors-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1.25rem}
+.doctor-card{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--gray-200);overflow:hidden;transition:var(--transition);cursor:pointer}
+.doctor-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.doc-img{position:relative;width:100%;aspect-ratio:1;overflow:hidden;background:linear-gradient(135deg,var(--pale),var(--ice))}
+.doc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.doctor-card:hover .doc-img img{transform:scale(1.05)}
+.doc-badge{position:absolute;bottom:8px;right:8px;background:var(--sky);color:var(--white);padding:.2rem .55rem;border-radius:4px;font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.doc-info{padding:1.1rem 1.3rem 1.3rem}
+.doc-info h3{font-family:var(--font-display);font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:.15rem}
+.doc-info .spec{font-size:.76rem;font-weight:600;color:var(--sky);margin-bottom:.2rem}
+.doc-info .cred{font-size:.72rem;color:var(--gray-400);line-height:1.4}
+
+/* ABOUT */
+#about{background:var(--navy);color:var(--white);position:relative;overflow:hidden}
+#about::before{content:'';position:absolute;top:-20%;right:-10%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(46,127,207,.12),transparent 70%);pointer-events:none}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+#about .section-tag{color:var(--gold-light);background:rgba(212,167,66,.12)}
+#about .section-title{color:var(--white)}
+#about .section-desc{color:rgba(255,255,255,.6);margin-bottom:2.5rem}
+.about-values{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.value-item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:1.1rem;transition:var(--transition)}
+.value-item:hover{background:rgba(255,255,255,.08);border-color:rgba(93,163,232,.25)}
+.value-item strong{display:block;font-size:.85rem;color:var(--sky-light);margin-bottom:.2rem}
+.value-item span{font-size:.78rem;color:rgba(255,255,255,.5)}
+.about-visual{display:flex;align-items:center;justify-content:center}
+.about-shape{width:100%;max-width:340px;aspect-ratio:1;border-radius:32% 68% 60% 40%/45% 35% 65% 55%;background:linear-gradient(135deg,var(--sky),var(--blue),#0d2a50);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;box-shadow:0 30px 80px rgba(46,127,207,.3);animation:float 8s ease-in-out infinite}
+.about-shape .big-num{font-family:var(--font-display);font-size:clamp(3rem,6vw,4.5rem);font-weight:400;color:var(--white)}
+.about-shape .big-label{font-size:.85rem;opacity:.7;text-transform:uppercase;letter-spacing:.12em;color:var(--white)}
+
+/* TESTIMONIALS */
+#testimonials{background:var(--gray-50)}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem}
+.test-card{background:var(--white);border-radius:var(--radius-lg);padding:2rem;border:1px solid var(--gray-200);transition:var(--transition);position:relative}
+.test-card:hover{box-shadow:var(--shadow-md);border-color:var(--ice)}
+.test-card::before{content:'\201C';position:absolute;top:10px;right:18px;font-family:var(--font-display);font-size:3.5rem;color:var(--ice);line-height:1}
+.test-card p{font-size:.86rem;color:var(--gray-600);line-height:1.7;font-style:italic;margin-bottom:.8rem;position:relative;z-index:1}
+.test-author{font-size:.8rem;font-weight:600;color:var(--navy)}
+
+/* PATIENT RESOURCES */
+#resources{background:var(--white)}
+.resources-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.resource-card{background:var(--white);border:1px solid var(--gray-200);border-radius:var(--radius-lg);transition:var(--transition);cursor:pointer;display:block;overflow:hidden}
+.resource-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--sky)}
+.res-thumb{width:100%;height:120px;position:relative;overflow:hidden}
+.res-thumb svg{width:100%;height:100%;display:block}
+.res-body{padding:1.3rem 1.5rem 1.5rem}
+.resource-card h3{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.resource-card p{font-size:.82rem;color:var(--gray-600);line-height:1.5}
+.res-arrow{display:inline-flex;align-items:center;gap:.3rem;margin-top:.6rem;font-size:.76rem;font-weight:600;color:var(--sky);opacity:0;transform:translateY(6px);transition:var(--transition)}
+.resource-card:hover .res-arrow{opacity:1;transform:translateY(0)}
+.res-arrow svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* LOCATIONS */
+.locations-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.loc-card{background:var(--white);border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:1.8rem;transition:var(--transition);position:relative;overflow:hidden}
+.loc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--sky)}
+.loc-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--sky),var(--sky-light));opacity:0;transition:var(--transition)}
+.loc-card:hover::before{opacity:1}
+.loc-card h3{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:.7rem}
+.loc-det{display:flex;align-items:flex-start;gap:.5rem;font-size:.83rem;color:var(--gray-600);margin-bottom:.4rem}
+.loc-det svg{width:15px;height:15px;stroke:var(--sky);flex-shrink:0;margin-top:2px;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.loc-hours{margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--gray-200);font-size:.76rem;color:var(--gray-400)}
+
+/* CTA */
+.contact-cta{background:linear-gradient(160deg,var(--navy) 0%,#0e2d55 40%,#154275 100%);background-size:200% 200%;animation:gradientShift 12s ease infinite;padding:6rem 3rem;text-align:center;color:var(--white);position:relative;overflow:hidden}
+.contact-cta::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(46,127,207,.1),transparent 70%);pointer-events:none}
+.contact-cta .section-tag{color:var(--gold-light);background:rgba(212,167,66,.12)}
+.contact-cta .section-title{color:var(--white);margin-bottom:1rem}
+.contact-cta .section-desc{color:rgba(255,255,255,.6);margin:0 auto 2.5rem;text-align:center}
+.contact-methods{display:flex;justify-content:center;gap:2.5rem;margin-top:2.5rem;flex-wrap:wrap}
+.contact-method{display:flex;align-items:center;gap:.6rem;color:rgba(255,255,255,.6);font-size:.86rem}
+.contact-method svg{width:18px;height:18px;stroke:var(--sky-light);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,.4);padding:3rem;border-top:1px solid rgba(255,255,255,.05)}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;align-items:start}
+.footer-logo{font-family:var(--font-display);font-size:1.15rem;font-weight:700;color:rgba(255,255,255,.7);margin-bottom:.5rem}.footer-logo span{color:var(--sky)}
+.footer-desc{font-size:.75rem;line-height:1.6;margin-bottom:1rem;color:rgba(255,255,255,.35)}
+.social-links{display:flex;gap:.6rem}
+.social-links a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.social-links a:hover{background:var(--sky);border-color:var(--sky)}
+.social-links a svg{width:16px;height:16px;fill:rgba(255,255,255,.5)}.social-links a:hover svg{fill:var(--white)}
+.footer-col h4{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.5);margin-bottom:.8rem}
+.footer-col a{display:block;font-size:.78rem;color:rgba(255,255,255,.35);padding:.2rem 0;transition:var(--transition)}.footer-col a:hover{color:var(--sky-light)}
+.footer-bottom{max-width:1200px;margin:1.5rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-bottom p{font-size:.72rem;color:rgba(255,255,255,.3)}
+.footer-bottom a{font-size:.72rem;color:rgba(255,255,255,.3);margin-left:1.5rem;transition:var(--transition)}.footer-bottom a:hover{color:var(--sky-light)}
+
+/* MODAL / OVERLAY */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:2000;background:rgba(7,21,37,.7);backdrop-filter:blur(8px);overflow-y:auto;padding:2rem}
+.modal-overlay.active{display:flex;justify-content:center;align-items:flex-start}
+.modal{background:var(--white);border-radius:var(--radius-lg);max-width:800px;width:100%;margin:2rem auto;position:relative;overflow:hidden;animation:fadeUp .4s ease}
+.modal-close{position:absolute;top:1rem;right:1rem;width:36px;height:36px;border-radius:50%;background:var(--gray-100);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:10;transition:var(--transition)}
+.modal-close:hover{background:var(--gray-200)}
+.modal-close svg{width:18px;height:18px;stroke:var(--gray-600);fill:none;stroke-width:2;stroke-linecap:round}
+.modal-hero{padding:2.5rem;background:linear-gradient(135deg,var(--pale),var(--ice))}
+.modal-hero.doc-modal-hero{display:flex;gap:2rem;align-items:center}
+.modal-hero.doc-modal-hero img{width:160px;height:160px;border-radius:var(--radius-lg);object-fit:cover;border:3px solid var(--white);box-shadow:var(--shadow-md)}
+.modal-hero h2{font-family:var(--font-display);font-size:1.8rem;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.modal-hero .m-spec{font-size:.88rem;font-weight:600;color:var(--sky);margin-bottom:.5rem}
+.modal-hero .m-phone{font-size:.82rem;color:var(--gray-600)}
+.modal-body{padding:2.5rem}
+.modal-body h3{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--navy);margin-bottom:.6rem;margin-top:1.5rem}
+.modal-body h3:first-child{margin-top:0}
+.modal-body p,.modal-body li{font-size:.88rem;color:var(--gray-600);line-height:1.7}
+.modal-body ul{list-style:none;padding:0}
+.modal-body ul li{padding:.25rem 0;padding-left:1.2rem;position:relative}
+.modal-body ul li::before{content:'';position:absolute;left:0;top:.65rem;width:6px;height:6px;border-radius:50%;background:var(--sky)}
+.svc-modal-hero{text-align:center;padding:3rem 2.5rem}
+.svc-modal-hero .svc-modal-icon{width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg,var(--sky),var(--sky-light));display:flex;align-items:center;justify-content:center;margin:0 auto 1rem}
+.svc-modal-hero .svc-modal-icon svg{width:36px;height:36px;stroke:var(--white);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* GALLERY */
+#gallery{background:var(--white)}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1.5rem}
+.vid-card{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--gray-200);background:var(--white);transition:var(--transition);cursor:pointer}
+.vid-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--sky)}
+.vid-thumb{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
+.vid-thumb svg{width:100%;height:100%;display:block}
+.vid-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.2);transition:var(--transition)}
+.vid-card:hover .vid-play{transform:translate(-50%,-50%) scale(1.1);background:var(--sky)}
+.vid-play svg{width:22px;height:22px;fill:var(--sky);margin-left:2px;transition:var(--transition)}
+.vid-card:hover .vid-play svg{fill:var(--white)}
+.vid-info{padding:1.2rem 1.4rem}
+.vid-info h3{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:.25rem}
+.vid-info p{font-size:.78rem;color:var(--gray-400)}
+/* Video modal */
+.vid-modal-body{padding:0}
+.vid-modal-body .vid-embed{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.vid-modal-body .vid-embed iframe{width:100%;height:100%;border:none}
+.vid-modal-body .vid-desc{padding:1.5rem 2rem 2rem}
+.vid-modal-body .vid-desc h2{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:var(--navy);margin-bottom:.5rem}
+.vid-modal-body .vid-desc p{font-size:.9rem;color:var(--gray-600);line-height:1.7}
+
+/* IVC BULLETIN */
+#bulletin{background:linear-gradient(180deg,var(--gray-50),var(--white))}
+.bulletin-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
+.bulletin-featured{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--gray-200);background:var(--white);transition:var(--transition);cursor:pointer}
+.bulletin-featured:hover{box-shadow:var(--shadow-lg);border-color:var(--sky)}
+.bf-img{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative}
+.bf-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.bulletin-featured:hover .bf-img img{transform:scale(1.03)}
+.bf-date{position:absolute;top:12px;left:12px;background:var(--sky);color:var(--white);padding:.25rem .7rem;border-radius:5px;font-size:.68rem;font-weight:600}
+.bf-body{padding:1.5rem 1.8rem 1.8rem}
+.bf-body h3{font-family:var(--font-display);font-size:1.3rem;font-weight:600;color:var(--navy);margin-bottom:.5rem;line-height:1.3}
+.bf-body p{font-size:.88rem;color:var(--gray-600);line-height:1.7;margin-bottom:1rem}
+.bf-link{font-size:.8rem;font-weight:600;color:var(--sky);display:inline-flex;align-items:center;gap:.3rem}
+.bf-link svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bulletin-list{display:flex;flex-direction:column;gap:1rem}
+.bl-card{display:flex;gap:1rem;padding:1rem;border-radius:var(--radius);border:1px solid var(--gray-200);background:var(--white);transition:var(--transition);cursor:pointer;align-items:center}
+.bl-card:hover{box-shadow:var(--shadow-md);border-color:var(--sky)}
+.bl-thumb{width:100px;min-width:100px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;position:relative}
+.bl-thumb img{width:100%;height:100%;object-fit:cover}
+.bl-thumb .bl-date{position:absolute;bottom:4px;left:4px;background:rgba(7,21,37,.7);color:var(--white);padding:.15rem .4rem;border-radius:3px;font-size:.6rem;font-weight:600}
+.bl-info h4{font-family:var(--font-display);font-size:.95rem;font-weight:600;color:var(--navy);line-height:1.3;margin-bottom:.25rem}
+.bl-info p{font-size:.76rem;color:var(--gray-400);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:768px){.bulletin-layout{grid-template-columns:1fr}.bl-card{flex-direction:row}.bl-thumb{width:80px;min-width:80px}}
+
+/* MAP */
+.loc-map{margin-top:.8rem;border-radius:8px;overflow:hidden;border:1px solid var(--gray-200);height:180px;position:relative;background:var(--gray-100)}
+.loc-map iframe{width:100%;height:100%;border:none}
+
+/* APPT FORM */
+.appt-form{display:flex;flex-direction:column;gap:1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{display:flex;flex-direction:column;gap:.3rem}
+.form-group label{font-size:.78rem;font-weight:600;color:var(--navy)}
+.form-group input,.form-group select,.form-group textarea{
+  padding:.6rem .8rem;border:1.5px solid var(--gray-200);border-radius:8px;
+  font-family:var(--font-body);font-size:.85rem;color:var(--text);
+  transition:var(--transition);background:var(--white);outline:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(46,127,207,.1)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-success{text-align:center;padding:2rem}
+.form-success svg{width:64px;height:64px;stroke:var(--sky);fill:none;stroke-width:1.5;margin:0 auto 1rem}
+.form-success h3{font-family:var(--font-display);font-size:1.4rem;color:var(--navy);margin-bottom:.5rem}
+.form-success p{color:var(--gray-600);font-size:.9rem}
+@media(max-width:600px){.form-row{grid-template-columns:1fr}}
+
+/* RESPONSIVE */
+@media(max-width:1024px){nav{padding:0 2rem}.section{padding:4.5rem 2rem}.hero{padding:0 2rem;padding-top:80px}.hero-content{grid-template-columns:1fr;text-align:center}.hero-sub{margin:0 auto 2.5rem}.hero-btns{justify-content:center}.hero-visual{margin-top:2rem}.hero-stats{justify-content:center}.about-grid{grid-template-columns:1fr}.about-visual{order:-1}.footer-inner{grid-template-columns:1fr}}
+@media(max-width:768px){.nav-links,.nav-phone{display:none}.hamburger{display:block}nav{padding:0 1.2rem}.section{padding:3.5rem 1.2rem}.hero{padding:0 1.2rem;padding-top:80px;min-height:auto;padding-bottom:3rem}.hero h1{font-size:2rem}.eye-wrapper{width:240px;height:240px}.eye-iris{width:120px;height:120px}.eye-pupil{width:38px;height:38px}.about-values{grid-template-columns:1fr}.contact-methods{flex-direction:column;align-items:center}.footer-inner{grid-template-columns:1fr}.footer-bottom{flex-direction:column;text-align:center}.hero-stats{flex-direction:column;align-items:center}.doctors-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.modal-hero.doc-modal-hero{flex-direction:column;text-align:center}.modal{margin:1rem}}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="logo-wrap">
+    <img src="https://www.insightvisioncenter.com/wp-content/uploads/2015/10/Insight-vision-logo-new.png" alt="InSight Vision Center Logo" class="logo-img"/>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero" class="active" onclick="smoothNav(event,'hero')">Home</a></li>
+    <li><a href="#services" onclick="smoothNav(event,'services')">Services</a></li>
+    <li><a href="#doctors" onclick="smoothNav(event,'doctors')">Doctors</a></li>
+    <li><a href="#about" onclick="smoothNav(event,'about')">About</a></li>
+    <li><a href="#resources" onclick="smoothNav(event,'resources')">Patient Resources</a></li>
+    <li><a href="#gallery" onclick="smoothNav(event,'gallery')">Gallery</a></li>
+    <li><a href="#locations" onclick="smoothNav(event,'locations')">Locations</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="tel:5594495050" class="nav-phone"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>(559) 449-5050</a>
+    <button class="btn btn-sky" onclick="openApptModal()">Request Appointment</button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" onclick="smoothNav(event,'hero');toggleMenu()">Home</a>
+  <a href="#services" onclick="smoothNav(event,'services');toggleMenu()">Services</a>
+  <a href="#doctors" onclick="smoothNav(event,'doctors');toggleMenu()">Doctors</a>
+  <a href="#about" onclick="smoothNav(event,'about');toggleMenu()">About</a>
+  <a href="#resources" onclick="smoothNav(event,'resources');toggleMenu()">Patient Resources</a>
+  <a href="#gallery" onclick="smoothNav(event,'gallery');toggleMenu()">Gallery</a>
+  <a href="#locations" onclick="smoothNav(event,'locations');toggleMenu()">Locations</a>
+  <a href="tel:5594495050" style="color:var(--sky);font-weight:700">(559) 449-5050</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div><div class="hero-grid-bg"></div><div class="particle p1"></div><div class="particle p2"></div><div class="particle p3"></div><div class="particle p4"></div><div class="particle p5"></div><div class="ripple-ring rr1"></div><div class="ripple-ring rr2"></div><div class="ripple-ring rr3"></div></div>
+  <div class="hero-content">
+    <div style="animation:fadeUp .9s ease both">
+      <div class="hero-tag">The Central Valley's Trusted Eye Care Since 1977</div>
+      <h1>Clarity of Vision,<br/><strong>Quality of Life</strong></h1>
+      <p class="hero-sub">World-class ophthalmology and optometry in the heart of the Central Valley — from routine exams and dry eye treatment to advanced LASIK, cataract, glaucoma, cornea surgery, and collagen crosslinking for keratoconus. Services available in English, Spanish, Punjabi, and Hmong.</p>
+      <div class="hero-btns">
+        <button class="btn btn-gold btn-lg" onclick="openApptModal()">Request Appointment <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+        <button class="btn btn-outline-w btn-lg" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Explore Services</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">45+</div><div class="hero-stat-label">Years of Care</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">10+</div><div class="hero-stat-label">Eye Specialists</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">4</div><div class="hero-stat-label">Locations</div></div>
+      </div>
+    </div>
+    <div class="hero-visual" style="animation:fadeUp .9s .2s ease both">
+      <div class="eye-wrapper"><div class="eye-ring"></div><div class="eye-ring-2"></div><div class="eye-ring-3"></div><div class="eye-iris"></div><div class="eye-pupil"></div><div class="orbit-dot od1"></div><div class="orbit-dot od2"></div><div class="orbit-dot od3"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-title">Comprehensive Eye Care Services</h2>
+    <p class="section-desc">From routine vision exams to complex surgical procedures, our specialists provide the full spectrum of ophthalmic care.</p>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section" id="doctors">
+  <div class="section-inner">
+    <div class="section-tag">Our Team</div>
+    <h2 class="section-title">Meet Our Physicians</h2>
+    <p class="section-desc">Qualified, certified, and dedicated ophthalmologists & optometrists providing the highest quality of care.</p>
+    <div class="doctors-grid" id="doctorsGrid"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-content anim-up">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Focused on You Since 1977</h2>
+        <p class="section-desc">InSight Vision Center is the Central Valley's first choice for LASIK, Glaucoma, Cataract, Blepharoplasty, Eye Surgery and Eye Care Services. Our team uses the latest eye care technology to provide patients the highest quality of care.</p>
+        <div class="about-values">
+          <div class="value-item"><strong>Subspecialty Expertise</strong><span>Cornea, glaucoma & crosslinking specialists</span></div>
+          <div class="value-item"><strong>On-Site Surgery</strong><span>3-room ambulatory surgical center</span></div>
+          <div class="value-item"><strong>Full Spectrum Care</strong><span>From routine exams to complex surgery</span></div>
+          <div class="value-item"><strong>Multilingual Staff</strong><span>English, Spanish, Punjabi & Hmong</span></div>
+        </div>
+      </div>
+      <div class="about-visual anim-up"><div class="about-shape"><div class="big-num">1977</div><div class="big-label">Est. Fresno, CA</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="section-inner">
+    <div class="section-tag">Patient Voices</div>
+    <h2 class="section-title">What Our Patients Say</h2>
+    <p class="section-desc">Reliable & trusted — hear from patients about their experience.</p>
+    <div class="test-grid">
+      <div class="test-card anim-up"><p>I cannot say enough good things about Dr. Eric Poulsen and his entire office staff. I recently had LASIK and could not have been better taken care of. Simply put, he is the absolute best!</p><div class="test-author">— Cara E.</div></div>
+      <div class="test-card anim-up"><p>Pleasant office and staff. Didn't wait long at all. Dr. Salahuddin was fantastic. Personable, knowledgeable, and seems to care about patients. Went above and beyond.</p><div class="test-author">— Izzy Z.</div></div>
+      <div class="test-card anim-up"><p>The entire experience was outstanding. Dr. Poulsen is great, precise, and takes care of you as a patient. The miracle of seeing without glasses makes up for everything!</p><div class="test-author">— Brett Barnard</div></div>
+      <div class="test-card anim-up"><p>Great place with the highest technology and great customer care! They are sure to make you feel at home.</p><div class="test-author">— Melisa Knowles Spolini</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PATIENT RESOURCES -->
+<section class="section" id="resources">
+  <div class="section-inner">
+    <div class="section-tag">Patient Resources</div>
+    <h2 class="section-title">Resources for Our Patients</h2>
+    <p class="section-desc">Everything you need to prepare for your visit and manage your eye care.</p>
+    <div class="resources-grid">
+      <div class="resource-card anim-up" onclick="openResModal('financing')">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg1)"/><circle cx="280" cy="20" r="50" fill="rgba(232,195,106,.05)"/><rect x="30" y="30" width="100" height="60" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-width="1"/><rect x="30" y="30" width="100" height="20" rx="8" fill="rgba(93,163,232,.15)"/><rect x="30" y="30" width="100" height="20" rx="8" ry="0" fill="rgba(93,163,232,.15)"/><circle cx="50" cy="70" r="8" fill="rgba(232,195,106,.15)" stroke="rgba(232,195,106,.25)" stroke-width="1"/><text x="46" y="74" fill="rgba(232,195,106,.5)" font-size="10" font-weight="700" font-family="serif">$</text><rect x="65" y="64" width="50" height="5" rx="2.5" fill="rgba(255,255,255,.08)"/><rect x="65" y="64" width="35" height="5" rx="2.5" fill="rgba(93,163,232,.25)"/><rect x="65" y="74" width="50" height="5" rx="2.5" fill="rgba(255,255,255,.06)"/><rect x="65" y="74" width="22" height="5" rx="2.5" fill="rgba(232,195,106,.2)"/><rect x="160" y="35" width="130" height="50" rx="8" fill="rgba(255,255,255,.04)" stroke="rgba(232,195,106,.15)" stroke-width="1"/><text x="175" y="55" fill="rgba(232,195,106,.5)" font-size="9" font-weight="600" font-family="sans-serif">CareCredit</text><text x="175" y="72" fill="rgba(255,255,255,.2)" font-size="7" font-family="sans-serif">0% APR financing available</text><circle cx="260" cy="60" r="12" fill="rgba(232,195,106,.1)"/><path d="M255 60 L258 63 L266 55" stroke="rgba(232,195,106,.45)" stroke-width="1.5" fill="none"/><text x="16" y="18" fill="rgba(232,195,106,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">FINANCING</text></svg></div>
+        <div class="res-body"><h3>Financing & CareCredit</h3><p>Flexible payment options to make your eye care affordable.</p><span class="res-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+      <div class="resource-card anim-up" onclick="openResModal('newpatient')">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#154275"/><stop offset="100%" stop-color="#0e2d55"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg2)"/><circle cx="40" cy="100" r="50" fill="rgba(93,163,232,.04)"/><rect x="40" y="20" width="80" height="80" rx="6" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)" stroke-width="1"/><path d="M65 20 L65 35 L80 35" fill="rgba(93,163,232,.1)" stroke="rgba(93,163,232,.2)" stroke-width=".8"/><rect x="50" y="42" width="55" height="4" rx="2" fill="rgba(255,255,255,.12)"/><rect x="50" y="52" width="40" height="4" rx="2" fill="rgba(255,255,255,.08)"/><rect x="50" y="62" width="50" height="4" rx="2" fill="rgba(255,255,255,.08)"/><rect x="50" y="72" width="30" height="4" rx="2" fill="rgba(255,255,255,.06)"/><rect x="50" y="82" width="45" height="4" rx="2" fill="rgba(255,255,255,.06)"/><rect x="155" y="28" width="130" height="28" rx="6" fill="rgba(93,163,232,.08)" stroke="rgba(93,163,232,.15)" stroke-width=".8"/><rect x="163" y="36" width="10" height="10" rx="2" fill="none" stroke="rgba(93,163,232,.3)" stroke-width="1"/><path d="M166 41 L168 43 L172 38" stroke="rgba(93,163,232,.5)" stroke-width="1.2" fill="none"/><text x="180" y="44" fill="rgba(255,255,255,.2)" font-size="8" font-family="sans-serif">Photo ID</text><rect x="155" y="64" width="130" height="28" rx="6" fill="rgba(232,195,106,.06)" stroke="rgba(232,195,106,.12)" stroke-width=".8"/><rect x="163" y="72" width="10" height="10" rx="2" fill="none" stroke="rgba(232,195,106,.3)" stroke-width="1"/><path d="M166 77 L168 79 L172 74" stroke="rgba(232,195,106,.5)" stroke-width="1.2" fill="none"/><text x="180" y="80" fill="rgba(255,255,255,.2)" font-size="8" font-family="sans-serif">Insurance card</text><text x="16" y="18" fill="rgba(93,163,232,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">NEW PATIENT</text></svg></div>
+        <div class="res-body"><h3>New Patient Information</h3><p>What to bring, what to expect, and how to prepare.</p><span class="res-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+      <div class="resource-card anim-up" onclick="openResModal('vsp')">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071525"/><stop offset="100%" stop-color="#154275"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg3)"/><circle cx="290" cy="90" r="60" fill="rgba(93,163,232,.04)"/><circle cx="100" cy="55" r="28" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width="1"/><circle cx="100" cy="48" r="11" fill="rgba(93,163,232,.2)"/><path d="M82 72 a18 18 0 0136 0" fill="rgba(93,163,232,.12)"/><path d="M135 45 L145 45" stroke="rgba(255,255,255,.1)" stroke-width="1"/><path d="M145 45 L155 42" stroke="rgba(93,163,232,.2)" stroke-width="1" stroke-dasharray="3 2"/><rect x="155" y="28" width="130" height="55" rx="8" fill="rgba(255,255,255,.04)" stroke="rgba(93,163,232,.15)" stroke-width="1"/><text x="170" y="47" fill="rgba(93,163,232,.5)" font-size="14" font-weight="700" font-family="sans-serif">VSP</text><text x="205" y="47" fill="rgba(255,255,255,.15)" font-size="8" font-family="sans-serif">Vision Service Plan</text><rect x="170" y="55" width="100" height="4" rx="2" fill="rgba(255,255,255,.06)"/><rect x="170" y="63" width="70" height="4" rx="2" fill="rgba(255,255,255,.04)"/><circle cx="172" y="55" r="0"/><path d="M260 40 L266 46 L276 34" stroke="rgba(93,163,232,.35)" stroke-width="2" fill="none"/><text x="16" y="18" fill="rgba(93,163,232,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">VISION PLAN</text></svg></div>
+        <div class="res-body"><h3>Enroll in VSP</h3><p>Vision Service Plan enrollment and how to use your benefits.</p><span class="res-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+      <div class="resource-card anim-up" onclick="openResModal('portal')">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#071525"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg4)"/><circle cx="50" cy="30" r="40" fill="rgba(93,163,232,.04)"/><rect x="60" y="22" width="200" height="76" rx="8" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.1)" stroke-width="1"/><rect x="60" y="22" width="200" height="22" rx="8" fill="rgba(93,163,232,.08)"/><circle cx="75" cy="33" r="4" fill="rgba(255,255,255,.1)"/><circle cx="87" cy="33" r="4" fill="rgba(255,255,255,.08)"/><circle cx="99" cy="33" r="4" fill="rgba(255,255,255,.06)"/><rect x="75" y="52" width="60" height="6" rx="3" fill="rgba(255,255,255,.08)"/><rect x="75" y="64" width="80" height="6" rx="3" fill="rgba(255,255,255,.05)"/><rect x="75" y="76" width="50" height="6" rx="3" fill="rgba(255,255,255,.05)"/><rect x="190" y="52" width="55" height="22" rx="5" fill="rgba(93,163,232,.12)" stroke="rgba(93,163,232,.2)" stroke-width=".8"/><rect x="196" y="58" width="8" height="8" rx="1.5" fill="none" stroke="rgba(93,163,232,.35)" stroke-width="1"/><path d="M208 58 L230 58" stroke="rgba(255,255,255,.1)" stroke-width=".8"/><path d="M208 64" stroke="rgba(255,255,255,.06)" stroke-width=".8"/><rect x="190" y="80" width="55" height="10" rx="5" fill="rgba(93,163,232,.15)"/><text x="198" y="88" fill="rgba(255,255,255,.3)" font-size="7" font-family="sans-serif">Login →</text><text x="16" y="18" fill="rgba(93,163,232,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">PATIENT PORTAL</text></svg></div>
+        <div class="res-body"><h3>Patient Portal</h3><p>Access records, results, and message your care team.</p><span class="res-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+      <div class="resource-card anim-up" onclick="openResModal('blog')">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg5)"/><circle cx="270" cy="30" r="50" fill="rgba(232,195,106,.04)"/><rect x="30" y="25" width="75" height="70" rx="6" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)" stroke-width=".8"/><rect x="36" y="31" width="63" height="30" rx="3" fill="rgba(93,163,232,.1)"/><rect x="36" y="67" width="45" height="4" rx="2" fill="rgba(255,255,255,.1)"/><rect x="36" y="76" width="55" height="3" rx="1.5" fill="rgba(255,255,255,.06)"/><rect x="36" y="83" width="40" height="3" rx="1.5" fill="rgba(255,255,255,.04)"/><rect x="125" y="25" width="75" height="70" rx="6" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)" stroke-width=".8"/><rect x="131" y="31" width="63" height="30" rx="3" fill="rgba(232,195,106,.08)"/><rect x="131" y="67" width="50" height="4" rx="2" fill="rgba(255,255,255,.1)"/><rect x="131" y="76" width="55" height="3" rx="1.5" fill="rgba(255,255,255,.06)"/><rect x="131" y="83" width="35" height="3" rx="1.5" fill="rgba(255,255,255,.04)"/><rect x="220" y="25" width="75" height="70" rx="6" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width=".8"/><rect x="226" y="31" width="63" height="30" rx="3" fill="rgba(93,163,232,.07)"/><rect x="226" y="67" width="40" height="4" rx="2" fill="rgba(255,255,255,.08)"/><rect x="226" y="76" width="50" height="3" rx="1.5" fill="rgba(255,255,255,.05)"/><text x="16" y="18" fill="rgba(232,195,106,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">BLOG & NEWS</text></svg></div>
+        <div class="res-body"><h3>Blog & News</h3><p>Latest articles on eye health, LASIK, and practice updates.</p><span class="res-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+      <div class="resource-card anim-up" onclick="openApptModal()">
+        <div class="res-thumb"><svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#154275"/><stop offset="100%" stop-color="#0e2d55"/></linearGradient></defs><rect width="320" height="120" fill="url(#rg6)"/><circle cx="50" cy="100" r="50" fill="rgba(232,195,106,.04)"/><rect x="70" y="20" width="180" height="80" rx="8" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.1)" stroke-width="1"/><rect x="70" y="20" width="180" height="24" rx="8" fill="rgba(232,195,106,.08)"/><text x="85" y="36" fill="rgba(232,195,106,.45)" font-size="10" font-weight="600" font-family="sans-serif">Schedule Your Visit</text><rect x="85" y="52" width="70" height="10" rx="3" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.08)" stroke-width=".5"/><text x="90" y="60" fill="rgba(255,255,255,.15)" font-size="6" font-family="sans-serif">Select Doctor ▾</text><rect x="165" y="52" width="70" height="10" rx="3" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.08)" stroke-width=".5"/><text x="170" y="60" fill="rgba(255,255,255,.15)" font-size="6" font-family="sans-serif">Preferred Time ▾</text><rect x="85" y="70" width="150" height="10" rx="3" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.08)" stroke-width=".5"/><text x="90" y="78" fill="rgba(255,255,255,.15)" font-size="6" font-family="sans-serif">Your Name</text><rect x="130" y="86" width="60" height="10" rx="5" fill="rgba(232,195,106,.2)"/><text x="142" y="94" fill="rgba(255,255,255,.4)" font-size="7" font-weight="600" font-family="sans-serif">Submit</text><text x="16" y="18" fill="rgba(232,195,106,.4)" font-size="8" font-weight="700" font-family="sans-serif" letter-spacing="1.5">BOOK NOW</text></svg></div>
+        <div class="res-body"><h3>Book Appointment</h3><p>Schedule your visit — choose your preferred doctor and time.</p><span class="res-arrow">Book now <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="section-inner">
+    <div class="section-tag">Gallery</div>
+    <h2 class="section-title">LASIK Videos & Education</h2>
+    <p class="section-desc">Learn about our practice, understand how LASIK works, and find out if you're a candidate. Watch our educational video series.</p>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- IVC BULLETIN -->
+<section class="section" id="bulletin">
+  <div class="section-inner">
+    <div class="section-tag">IVC Bulletin</div>
+    <h2 class="section-title">Latest Blog Posts & News</h2>
+    <p class="section-desc">Stay informed with the latest in eye care, LASIK research, and practice updates from our doctors.</p>
+    <div class="bulletin-layout">
+      <div class="bulletin-featured anim-up" onclick="openBlogModal(0)">
+        <div class="bf-img">
+          <img src="https://www.insightvisioncenter.com/wp-content/uploads/2026/03/How-long-do-IOLs-last.webp" alt="How Long Do IOL Lenses Last" loading="lazy"/>
+          <span class="bf-date">March 23, 2026</span>
+        </div>
+        <div class="bf-body">
+          <h3>How Long Do IOL Lenses Last After Cataract Eye Surgery?</h3>
+          <p>Intraocular lenses (IOLs) used in cataract surgery are designed to last a lifetime and do not wear out. Most patients do not need IOL replacement, as these lenses are made from durable materials like silicone or acrylic.</p>
+          <span class="bf-link">Read more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+      </div>
+      <div class="bulletin-list">
+        <div class="bl-card anim-up" onclick="openBlogModal(1)">
+          <div class="bl-thumb">
+            <img src="https://www.insightvisioncenter.com/wp-content/uploads/2026/03/LASIK-vs-Cataract-eye-surgery--640x440.webp" alt="LASIK vs Cataract Surgery" loading="lazy"/>
+            <span class="bl-date">Mar 16</span>
+          </div>
+          <div class="bl-info">
+            <h4>LASIK vs. Cataract Surgery: Understanding the Difference</h4>
+            <p>While both procedures improve vision, they address fundamentally different problems. Learn which option is right for you.</p>
+          </div>
+        </div>
+        <div class="bl-card anim-up" onclick="openBlogModal(2)">
+          <div class="bl-thumb">
+            <img src="https://www.insightvisioncenter.com/wp-content/uploads/2026/03/Floaters-After-Cataract-Surgery-640x440.webp" alt="Floaters After Cataract Surgery" loading="lazy"/>
+            <span class="bl-date">Mar 13</span>
+          </div>
+          <div class="bl-info">
+            <h4>Floaters After Cataract Surgery: Causes and Treatment</h4>
+            <p>Seeing floaters after cataract surgery is common and usually temporary. Learn about causes and when to be concerned.</p>
+          </div>
+        </div>
+        <div class="bl-card anim-up" onclick="openBlogModal(3)">
+          <div class="bl-thumb">
+            <img src="https://www.insightvisioncenter.com/wp-content/uploads/2026/02/LASIK-vs-Eye-glasses-640x440.png" alt="LASIK vs Glasses" loading="lazy"/>
+            <span class="bl-date">Feb 23</span>
+          </div>
+          <div class="bl-info">
+            <h4>LASIK Surgery vs. Glasses: Which One Fits Your Vision & Lifestyle?</h4>
+            <p>LASIK provides long-term correction while glasses offer flexibility. Compare costs, convenience, and outcomes.</p>
+          </div>
+        </div>
+        <div class="bl-card anim-up" onclick="openBlogModal(4)">
+          <div class="bl-thumb">
+            <img src="https://www.insightvisioncenter.com/wp-content/uploads/2026/02/Blurry-Vision-after-LASIK-640x440.png" alt="Blurry Vision after LASIK" loading="lazy"/>
+            <span class="bl-date">Feb 10</span>
+          </div>
+          <div class="bl-info">
+            <h4>How Long Will My Vision Be Blurry After LASIK?</h4>
+            <p>Most patients see clearly within 24 hours, but the full healing timeline varies. Here's what to expect.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="section" id="locations">
+  <div class="section-inner">
+    <div class="section-tag">Find Us</div>
+    <h2 class="section-title">Our Locations</h2>
+    <p class="section-desc">Conveniently located across Fresno to serve the Central Valley.</p>
+    <div class="locations-grid">
+      <div class="loc-card anim-up">
+        <h3>Main Office</h3>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>1360 East Herndon Ave., Suite #103 & 201, Fresno, CA 93720</span></div>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>(559) 449-5050</span></div>
+        <div class="loc-hours">Mon–Fri: 8am–5pm | Sat: 8am–12pm</div>
+        <div class="loc-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.5!2d-119.7732!3d36.8401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8094591c25a85a25%3A0x26c9d59b3c16e64e!2s1360%20E%20Herndon%20Ave%2C%20Fresno%2C%20CA%2093720!5e0!3m2!1sen!2sus!4v1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Main Office Map"></iframe>
+        </div>
+      </div>
+      <div class="loc-card anim-up">
+        <h3>Spruce Office</h3>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>1275 E Spruce Ave, Suite 101, Fresno, CA</span></div>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>(559) 449-5050</span></div>
+        <div class="loc-hours">Mon–Fri: 8am–5pm</div>
+        <div class="loc-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.5!2d-119.7865!3d36.7915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80945de4a0b6c1e3%3A0x1!2s1275%20E%20Spruce%20Ave%2C%20Fresno%2C%20CA!5e0!3m2!1sen!2sus!4v1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Spruce Office Map"></iframe>
+        </div>
+      </div>
+      <div class="loc-card anim-up">
+        <h3>Chestnut Surgical Center</h3>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>7014 Whitney Ave, Fresno, CA 93720</span></div>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>(559) 449-5050</span></div>
+        <div class="loc-hours">Mon–Fri: 8am–5pm</div>
+        <div class="loc-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.5!2d-119.7645!3d36.8355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809459ea7a15e16d%3A0x1!2s7014%20Whitney%20Ave%2C%20Fresno%2C%20CA%2093720!5e0!3m2!1sen!2sus!4v1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Chestnut Surgical Center Map"></iframe>
+        </div>
+      </div>
+      <div class="loc-card anim-up">
+        <h3>Fresno Surgical Hospital</h3>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>6125 N Fresno St, Fresno, CA 93710</span></div>
+        <div class="loc-det"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>(559) 449-5050</span></div>
+        <div class="loc-hours">Mon–Fri: 8am–5pm</div>
+        <div class="loc-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.5!2d-119.7903!3d36.8275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80945940a2b5c8e7%3A0x1!2s6125%20N%20Fresno%20St%2C%20Fresno%2C%20CA%2093710!5e0!3m2!1sen!2sus!4v1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Fresno Surgical Hospital Map"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact-cta" id="contact-section">
+  <div class="section-inner" style="position:relative;z-index:1">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Ready to See Clearly?</h2>
+    <p class="section-desc">Whether you need a routine eye exam or a consultation with one of our subspecialists, our team is ready to help.</p>
+    <button class="btn btn-gold btn-lg" onclick="openApptModal()">Book Online <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+    <div class="contact-methods">
+      <div class="contact-method"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.63A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><span>Call: (559) 449-5050</span></div>
+      <div class="contact-method"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg><span>Text: (559) 765-4120</span></div>
+      <div class="contact-method"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>info@insightvisioncenter.com</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">In<span>Sight</span> Vision Center</div>
+      <p class="footer-desc">The Central Valley's first choice for LASIK, Glaucoma, Cataract, and comprehensive Eye Care since 1977.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/InSightVisionCenterFresno/" target="_blank" title="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/insightvisioncenter/" target="_blank" title="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+        <a href="https://twitter.com/insightvisionca" target="_blank" title="X / Twitter"><svg viewBox="0 0 24 24"><path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-6.8-8.5L20 4h-2l-5.2 6.3L8 4H4z"/></svg></a>
+        <a href="https://www.yelp.com/biz/insight-vision-center-fresno-2" target="_blank" title="Yelp"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm4 0h-2v-6h2v6zm-2-8a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#services" onclick="smoothNav(event,'services')">Services</a>
+      <a href="#doctors" onclick="smoothNav(event,'doctors')">Our Doctors</a>
+      <a href="#about" onclick="smoothNav(event,'about')">About Us</a>
+      <a href="#resources" onclick="smoothNav(event,'resources')">Patient Resources</a>
+      <a href="#locations" onclick="smoothNav(event,'locations')">Locations</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="javascript:void(0)" onclick="openSvcModal(0)">LASIK</a>
+      <a href="javascript:void(0)" onclick="openSvcModal(2)">Cataract Surgery</a>
+      <a href="javascript:void(0)" onclick="openSvcModal(3)">Glaucoma</a>
+      <a href="javascript:void(0)" onclick="openSvcModal(9)">Corneal Cross-Linking</a>
+      <a href="javascript:void(0)" onclick="openSvcModal(6)">Eye Exam</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 InSight Vision Center. All Rights Reserved.</p>
+    <div>
+      <a href="javascript:void(0)" onclick="openResModal('privacy')">Privacy Policy</a>
+      <a href="javascript:void(0)" onclick="openResModal('security')">Security Policy</a>
+      <a href="javascript:void(0)" onclick="openResModal('nondiscrimination')">Nondiscrimination</a>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+<script>
+// DATA
+const doctors=[
+{name:"Eric J. Poulsen, MD",spec:"Ophthalmologist",badge:"MD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/10/Erich-J.-Poulsen.jpg",
+ education:["MD: University of California-Davis School of Medicine","BA: Brigham Young University, Provo, UT","Residency: Duke University Medical Center, Durham, NC"],
+ board:"American Board of Ophthalmology",
+ honors:"K. Alexander Dastgheib Award for Surgical Skill & Judgment, Alpha Omega Alpha Honor Medical Society, UC Davis School of Medicine Medal for Highest Academic Achievement",
+ member:"American Medical Association, American Academy of Ophthalmology, American Society of Cataract and Refractive Surgery, Fresno-Madera Medical Society",
+ bio:"I was attracted to ophthalmology because it allows me to help patients in a dramatic way and have a positive effect on their lives very quickly. I'm committed to the newest, most effective techniques and continue to assess ongoing innovations in technology and procedures, because nothing less than the best will do for my patients. We have several different laser systems that help us perform delicate eye surgeries such as LASIK and PRK. We use the latest techniques for diagnosing and treating cataracts, glaucoma and diabetic eye problems."},
+{name:"Azhar I. Salahuddin, MD",spec:"Cornea Specialist",badge:"MD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/10/Azhar-I.-Salahuddin.jpg",
+ education:["Medical Education: Boston University School of Medicine, Boston, MA","Internship: St. Elizabeth's Medical Center of Boston","Residency: State University of New York, Buffalo, NY","Fellowship: Henry Ford Hospital, Detroit, MI — Cornea, External Diseases & Refractive Surgery"],
+ board:"American Board of Ophthalmology",
+ honors:"",
+ member:"SightLife, SEE International, American Academy of Ophthalmology, Cornea Society, LRBT Eye Clinic in Karachi, Pakistan",
+ bio:"I have performed thousands of cataract surgeries and specialize in multifocal lenses as well as astigmatism correcting procedures such as toric lenses and limbal relaxing incisions (LRIs). I specialize in advanced corneal surgeries including keratoprostheses, stem cell transplantation, and collagen crosslinking for keratoconus. I also perform excisions of complex pterygia as well as minor plastics procedures including blepharoplasties and eyelid repair. I take pride in taking the time to understand my patients and thoroughly explain each diagnosis and treatment option. I am fluent in English, Spanish, Hindi, and Punjabi."},
+{name:"W. Andrew Maxwell, MD, PhD",spec:"Ophthalmologist",badge:"MD, PhD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/11/WAM-Suit-640x440.jpg",
+ education:["MD: University of South Carolina at Charleston","BS: University of California at Davis, Food Science and Technology"],
+ board:"",honors:"",member:"",bio:"Dr. Maxwell brings decades of ophthalmology experience and clinical excellence to InSight Vision Center."},
+{name:"Sanket S. Shah, MD",spec:"Ophthalmologist",badge:"MD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2023/10/dr-sanket-s-shah-640x440.webp",
+ education:["MD: Northwestern University Feinberg School of Medicine","BA: Emory University, Spanish"],
+ board:"",honors:"",member:"",bio:"Dr. Shah is a skilled ophthalmologist with training from one of the nation's top medical programs."},
+{name:"Ashley M. Riley, MD",spec:"Ophthalmologist",badge:"MD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2023/10/dr-ashley-m-riley-640x440.webp",
+ education:["MD: Indiana University School of Medicine","BA: Indiana University-Purdue University Indianapolis, Forensic Science"],
+ board:"",honors:"",member:"",bio:"Dr. Riley is dedicated to providing compassionate, high-quality eye care to patients of all ages."},
+{name:"Nathan Elledge, DO",spec:"Ophthalmologist",badge:"DO",img:"https://www.insightvisioncenter.com/wp-content/uploads/2025/10/nathan-elledge-md-640x440.webp",
+ education:["DO: Western University of Health Sciences, Pomona, CA","BS: California State University, Fresno — Biology"],
+ board:"",honors:"",member:"",bio:"Dr. Elledge brings a strong foundation in both osteopathic and ophthalmic medicine to the practice."},
+{name:"Sharon S. Hiyama, OD",spec:"Optometrist",badge:"OD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/10/Sharon-S.-Hiyama.jpg",
+ education:["Doctor of Optometry: Cum Laude, Southern California College of Optometry, Fullerton, CA"],
+ board:"",honors:"",member:"",bio:"Dr. Hiyama provides comprehensive eye exams and manages patients before and after refractive surgery."},
+{name:"Patrick J. Scott, OD",spec:"Optometrist",badge:"OD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/10/Patrick-J.-Scott.jpg",
+ education:["Doctor of Optometry: Valedictorian, Summa Cum Laude, Southern California College of Optometry","Optometry Residency: Primary Care, University of California"],
+ board:"",honors:"",member:"",bio:"Dr. Scott graduated at the top of his class and provides thorough optometric care with a focus on patient education."},
+{name:"Lisa L. Lu, OD",spec:"Optometrist",badge:"OD",img:"https://www.insightvisioncenter.com/wp-content/uploads/2015/11/Dr-Lisa-Lu-img-640x440.jpg",
+ education:["Doctor of Optometry: Pacific University College of Optometry, Forest Grove, OR","BS: Biological Science, University of California Merced"],
+ board:"",honors:"",member:"",bio:"Dr. Lu provides comprehensive optometric services with a patient-centered approach to vision care."}
+];
+
+const svgThumbs={
+lasik:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#2e7fcf"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg1)"/><ellipse cx="160" cy="70" rx="55" ry="40" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/><circle cx="160" cy="70" r="22" fill="rgba(93,163,232,.5)"/><circle cx="160" cy="70" r="10" fill="#071525"/><line x1="160" y1="20" x2="160" y2="50" stroke="#e8c36a" stroke-width="1.5" opacity=".7"/><line x1="145" y1="25" x2="155" y2="55" stroke="#e8c36a" stroke-width="1" opacity=".5"/><line x1="175" y1="25" x2="165" y2="55" stroke="#e8c36a" stroke-width="1" opacity=".5"/><circle cx="152" cy="63" r="3" fill="rgba(255,255,255,.4)"/></svg>`,
+laser:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#154275"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg2)"/><circle cx="160" cy="70" r="35" fill="none" stroke="rgba(93,163,232,.25)" stroke-width="1"/><circle cx="160" cy="70" r="50" fill="none" stroke="rgba(93,163,232,.15)" stroke-width="1" stroke-dasharray="4 4"/><line x1="60" y1="70" x2="260" y2="70" stroke="rgba(232,195,106,.6)" stroke-width="2"/><line x1="160" y1="20" x2="160" y2="120" stroke="rgba(232,195,106,.3)" stroke-width="1"/><circle cx="160" cy="70" r="6" fill="#5da3e8"/><circle cx="160" cy="70" r="2" fill="#fff"/></svg>`,
+cataract:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#0e2d55"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg3)"/><circle cx="130" cy="70" r="30" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.2)" stroke-width="1"/><circle cx="130" cy="70" r="12" fill="rgba(255,255,255,.15)"/><path d="M165 70 L175 60 L175 80 Z" fill="rgba(232,195,106,.6)"/><circle cx="200" cy="70" r="30" fill="none" stroke="rgba(93,163,232,.4)" stroke-width="1.5"/><circle cx="200" cy="70" r="12" fill="rgba(93,163,232,.3)"/><circle cx="200" cy="70" r="5" fill="#071525"/><circle cx="196" cy="66" r="2" fill="rgba(255,255,255,.3)"/></svg>`,
+glaucoma:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071525"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg4)"/><circle cx="160" cy="70" r="45" fill="none" stroke="rgba(93,163,232,.2)" stroke-width="1"/><circle cx="160" cy="70" r="30" fill="none" stroke="rgba(93,163,232,.15)" stroke-width="8" stroke-dasharray="8 4"/><circle cx="160" cy="70" r="12" fill="rgba(46,127,207,.4)"/><path d="M160 25 L160 35" stroke="rgba(232,195,106,.5)" stroke-width="2"/><path d="M160 105 L160 115" stroke="rgba(232,195,106,.5)" stroke-width="2"/><path d="M115 70 L125 70" stroke="rgba(232,195,106,.5)" stroke-width="2"/><path d="M195 70 L205 70" stroke="rgba(232,195,106,.5)" stroke-width="2"/></svg>`,
+cosmetic:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#2e7fcf"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg5)"/><ellipse cx="160" cy="70" rx="60" ry="30" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1"/><path d="M100 70 Q130 40 160 70 Q190 40 220 70" fill="none" stroke="rgba(232,195,106,.5)" stroke-width="1.5"/><path d="M100 70 Q130 100 160 70 Q190 100 220 70" fill="none" stroke="rgba(232,195,106,.5)" stroke-width="1.5"/><circle cx="160" cy="70" r="15" fill="rgba(93,163,232,.3)"/><circle cx="160" cy="70" r="6" fill="#071525"/><path d="M240 50 L250 40 L245 55 Z" fill="rgba(232,195,106,.4)"/></svg>`,
+retina:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#071525"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg6)"/><circle cx="160" cy="70" r="50" fill="none" stroke="rgba(93,163,232,.15)" stroke-width="1"/><circle cx="160" cy="70" r="20" fill="rgba(212,167,66,.15)" stroke="rgba(212,167,66,.3)" stroke-width="1"/><path d="M140 70 Q150 55 160 70 Q170 85 180 70" stroke="rgba(93,163,232,.4)" stroke-width="1.5" fill="none"/><path d="M130 60 Q145 45 160 60" stroke="rgba(93,163,232,.25)" stroke-width="1" fill="none"/><circle cx="160" cy="70" r="4" fill="rgba(232,195,106,.6)"/></svg>`,
+exam:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#154275"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg7)"/><text x="120" y="55" fill="rgba(255,255,255,.6)" font-family="serif" font-size="28" font-weight="bold">E</text><text x="108" y="80" fill="rgba(255,255,255,.4)" font-family="serif" font-size="20">F P</text><text x="100" y="100" fill="rgba(255,255,255,.25)" font-family="serif" font-size="15">T O Z</text><text x="95" y="118" fill="rgba(255,255,255,.15)" font-family="serif" font-size="11">L P E D</text><circle cx="220" cy="70" r="25" fill="none" stroke="rgba(93,163,232,.3)" stroke-width="1.5"/><line x1="220" y1="95" x2="235" y2="115" stroke="rgba(93,163,232,.3)" stroke-width="2"/></svg>`,
+contacts:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#0e2d55"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg8)"/><ellipse cx="160" cy="70" rx="40" ry="40" fill="none" stroke="rgba(93,163,232,.3)" stroke-width="1.5"/><ellipse cx="160" cy="70" rx="40" ry="15" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1" transform="rotate(-15 160 70)"/><ellipse cx="160" cy="70" rx="40" ry="15" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1" transform="rotate(15 160 70)"/><circle cx="160" cy="70" r="3" fill="rgba(232,195,106,.5)"/></svg>`,
+eyeglasses:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg9" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#154275"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg9)"/><circle cx="120" cy="70" r="28" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2"/><circle cx="200" cy="70" r="28" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2"/><path d="M148 70 Q160 62 172 70" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2"/><line x1="92" y1="65" x2="70" y2="58" stroke="rgba(255,255,255,.2)" stroke-width="2"/><line x1="228" y1="65" x2="250" y2="58" stroke="rgba(255,255,255,.2)" stroke-width="2"/><circle cx="120" cy="70" r="10" fill="rgba(93,163,232,.15)"/><circle cx="200" cy="70" r="10" fill="rgba(93,163,232,.15)"/></svg>`,
+crosslink:`<svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg10" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071525"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs><rect width="320" height="140" fill="url(#lg10)"/><path d="M110 100 Q160 20 210 100" fill="none" stroke="rgba(93,163,232,.4)" stroke-width="2"/><path d="M120 95 Q160 30 200 95" fill="none" stroke="rgba(232,195,106,.3)" stroke-width="1.5"/><line x1="130" y1="85" x2="130" y2="55" stroke="rgba(93,163,232,.2)" stroke-width="1"/><line x1="150" y1="70" x2="150" y2="40" stroke="rgba(93,163,232,.2)" stroke-width="1"/><line x1="170" y1="70" x2="170" y2="40" stroke="rgba(93,163,232,.2)" stroke-width="1"/><line x1="190" y1="85" x2="190" y2="55" stroke="rgba(93,163,232,.2)" stroke-width="1"/><circle cx="160" cy="15" r="8" fill="none" stroke="rgba(232,195,106,.5)" stroke-width="1.5"/><line x1="160" y1="23" x2="160" y2="35" stroke="rgba(232,195,106,.4)" stroke-width="1.5"/></svg>`
+};
+
+const services=[
+{id:"lasik",title:"LASIK",thumb:"lasik",desc:"Advanced laser vision correction starting at $2,095 per eye.",
+ full:"LASIK surgery (Laser Assisted In Situ Keratomileusis) is a popular type of laser vision correction used to treat nearsightedness, farsightedness, and astigmatism. With LASIK, an excimer laser reshapes the inner layers of the cornea to enable light rays to focus properly onto the retina. Depending on the type of vision problem, the cornea will be treated to have a steeper, flatter, or more rounded curvature.",icon:'<circle cx="12" cy="12" r="3"/><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>'},
+{id:"laser",title:"Laser Treatment",thumb:"laser",desc:"LASIK, PRK, and Epi-LASIK based on your unique optical analysis.",
+ full:"Laser eye surgery corrects refractive errors with the help of a highly focused light. Based on a full optical system analysis, an ophthalmologist can determine which type of laser surgery is necessary for you to attain clear vision. Types include LASIK, PRK, and Epi-LASIK.",icon:'<path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>'},
+{id:"cataract",title:"Cataract Surgery",thumb:"cataract",desc:"State-of-the-art cataract removal with premium IOL implant options.",
+ full:"A cataract is a clouding of the natural lens inside your eye. Cataract surgery is recommended once your vision starts to interfere with daily activities. We offer premium IOL implants including multifocal and toric lenses, all performed in our on-site ambulatory surgical center.",icon:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/>'},
+{id:"glaucoma",title:"Glaucoma Treatment",thumb:"glaucoma",desc:"Comprehensive management of all glaucoma types to preserve vision.",
+ full:"Glaucoma is a group of related eye disorders that can cause damage to the optic nerve. Types include Primary Open Angle, Narrow Angle, Normal-tension, Pigmentary, Secondary, and Congenital Glaucoma. Early detection and treatment are critical to preserving your vision.",icon:'<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><path d="M12 9v6M9 12h6"/>'},
+{id:"cosmetic",title:"Cosmetic",thumb:"cosmetic",desc:"Blepharoplasty, Botox, Restylane, and Latisse for appearance and comfort.",
+ full:"When you want to enhance your appearance, cosmetic eyecare is a safe and reliable option. Procedures include Blepharoplasty (eyelid surgery), Botox Injections, Restylane fillers, and Latisse for eyelash growth.",icon:'<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>'},
+{id:"retina",title:"Retina & Vitreous",thumb:"retina",desc:"Treatment for diabetic retinopathy, macular degeneration, and retinal detachment.",
+ full:"The retina lines the back wall of the eye and is responsible for sending nerve impulses to the brain. We treat Diabetic Retinopathy, Macular Degeneration, and Retinal Detachment to protect your critical vision.",icon:'<circle cx="12" cy="12" r="10"/><path d="M8 12a4 4 0 018 0"/>'},
+{id:"exam",title:"Eye Exam",thumb:"exam",desc:"Thorough examinations using advanced diagnostic technology for all ages.",
+ full:"Our comprehensive eye exams use advanced diagnostic technology to evaluate your complete visual system. We assess vision acuity, eye health, and screen for conditions like glaucoma, cataracts, and macular degeneration — for patients of all ages.",icon:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/>'},
+{id:"contacts",title:"Contact Lenses",thumb:"contacts",desc:"Expert fitting and prescriptions for all contact lens types.",
+ full:"Our optometrists provide expert fitting and prescriptions for all types of contact lenses, including daily disposables, extended wear, toric lenses for astigmatism, and multifocal lenses.",icon:'<circle cx="12" cy="12" r="3"/><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>'},
+{id:"eyeglasses",title:"Eyeglasses",thumb:"eyeglasses",desc:"Quality frames and lenses with expert guidance for the perfect fit.",
+ full:"We carry a wide selection of designer frames and high-quality lenses. Our opticians will help you find the perfect fit for your vision needs and personal style.",icon:'<circle cx="6" cy="12" r="4"/><circle cx="18" cy="12" r="4"/><path d="M10 12h4"/>'},
+{id:"crosslink",title:"Corneal Cross-Linking",thumb:"crosslink",desc:"Advanced treatment for keratoconus to halt progression and preserve vision.",
+ full:"Corneal cross-linking is an advanced procedure that strengthens the corneal tissue to halt the progression of keratoconus. Using UV light and riboflavin drops, the procedure creates new bonds between collagen fibers in the cornea.",icon:'<circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/>'}
+];
+
+// RENDER
+function renderServices(){
+  const g=document.getElementById('servicesGrid');
+  g.innerHTML=services.map((s,i)=>`<div class="service-card anim-up" onclick="openSvcModal(${i})"><div class="svc-thumb">${svgThumbs[s.thumb]}</div><div class="svc-body"><h3>${s.title}</h3><p>${s.desc}</p><span class="svc-arrow">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></div>`).join('');
+}
+function renderDoctors(){
+  const g=document.getElementById('doctorsGrid');
+  g.innerHTML=doctors.map((d,i)=>`<div class="doctor-card anim-up" onclick="openDocModal(${i})"><div class="doc-img"><img src="${d.img}" alt="${d.name}" loading="lazy"/><span class="doc-badge">${d.badge}</span></div><div class="doc-info"><h3>${d.name}</h3><div class="spec">${d.spec}</div><div class="cred">${d.education[0].replace(/^(MD|Medical Education|DO|Doctor of Optometry|BA|BS):\s*/,'')}</div></div></div>`).join('');
+}
+
+// MODALS
+function openDocModal(i){
+  const d=doctors[i];
+  let html=`<button class="modal-close" onclick="closeModal()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="modal-hero doc-modal-hero"><img src="${d.img}" alt="${d.name}"/><div><h2>${d.name}</h2><div class="m-spec">${d.spec}</div><div class="m-phone">559-449-5050</div></div></div>`;
+  html+=`<div class="modal-body">`;
+  html+=`<h3>Education & Training</h3><ul>${d.education.map(e=>`<li>${e}</li>`).join('')}</ul>`;
+  if(d.board)html+=`<h3>Board Certification</h3><p>${d.board}</p>`;
+  if(d.honors)html+=`<h3>Honors</h3><p>${d.honors}</p>`;
+  if(d.member)html+=`<h3>Memberships</h3><p>${d.member}</p>`;
+  html+=`<h3>About</h3><p>${d.bio}</p></div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function openSvcModal(i){
+  const s=services[i];
+  let html=`<button class="modal-close" onclick="closeModal()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="modal-hero svc-modal-hero"><div class="svc-modal-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg></div><h2>${s.title}</h2></div>`;
+  html+=`<div class="modal-body"><p>${s.full}</p>`;
+  html+=`<h3>Our Approach</h3><p>At InSight Vision Center, our experienced ophthalmologists and optometrists use the latest technology and techniques to deliver personalized ${s.title.toLowerCase()} care. We take the time to understand your unique needs and explain every treatment option.</p>`;
+  html+=`<div style="margin-top:1.5rem"><button class="btn btn-sky" onclick="closeModal();setTimeout(openApptModal,300)">Schedule a Consultation</button></div></div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function openApptModal(){
+  let html=`<button class="modal-close" onclick="closeModal()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="modal-hero svc-modal-hero"><div class="svc-modal-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><h2>Request an Appointment</h2></div>`;
+  html+=`<div class="modal-body"><div id="apptFormWrap"><div class="appt-form">
+    <div class="form-row"><div class="form-group"><label>First Name *</label><input type="text" id="af_first" required/></div><div class="form-group"><label>Last Name *</label><input type="text" id="af_last" required/></div></div>
+    <div class="form-row"><div class="form-group"><label>Phone *</label><input type="tel" id="af_phone"/></div><div class="form-group"><label>Email *</label><input type="email" id="af_email"/></div></div>
+    <div class="form-row"><div class="form-group"><label>Date of Birth</label><input type="date" id="af_dob"/></div><div class="form-group"><label>Preferred Doctor</label><select id="af_doc"><option value="">Select a Doctor</option><option>Eric J. Poulsen, MD</option><option>Azhar I. Salahuddin, MD</option><option>W. Andrew Maxwell, MD, PhD</option><option>Sanket S. Shah, MD</option><option>Ashley M. Riley, MD</option><option>Nathan Elledge, DO</option><option>Sharon S. Hiyama, OD</option><option>Patrick J. Scott, OD</option><option>Lisa L. Lu, OD</option></select></div></div>
+    <div class="form-row"><div class="form-group"><label>Type of Insurance</label><input type="text" id="af_ins"/></div><div class="form-group"><label>Preferred Time</label><select id="af_time"><option value="">Select</option><option>Morning (AM)</option><option>Afternoon (PM)</option></select></div></div>
+    <div class="form-group"><label>Reason for Visit / Notes</label><textarea id="af_notes" placeholder="Tell us how we can help..."></textarea></div>
+    <button class="btn btn-sky btn-lg" style="align-self:flex-start" onclick="submitAppt()">Submit Request</button>
+  </div></div></div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function submitAppt(){
+  const f=document.getElementById('af_first').value,l=document.getElementById('af_last').value;
+  if(!f||!l){alert('Please fill in your first and last name.');return}
+  document.getElementById('apptFormWrap').innerHTML=`<div class="form-success"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><h3>Thank You, ${f}!</h3><p>Your appointment request has been submitted. Our team will contact you shortly to confirm your visit.</p><p style="margin-top:1rem;font-size:.85rem;color:var(--gray-400)">You can also call us at <strong style="color:var(--navy)">(559) 449-5050</strong> or text <strong style="color:var(--navy)">(559) 765-4120</strong></p></div>`;
+}
+const resourceContent={
+  financing:{title:"Financing & CareCredit",icon:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
+    body:`<p>At InSight Vision Center, we believe cost should never be a barrier to great eye care. We offer several flexible financing options to help make your treatment affordable.</p>
+    <h3>CareCredit</h3><p>CareCredit is a healthcare credit card that lets you pay for out-of-pocket expenses not covered by insurance. Benefits include special financing options on purchases of $200 or more, no annual fees, and easy monthly payments. You can apply at our office or call us for assistance.</p>
+    <h3>Insurance</h3><p>We accept most major insurance plans including Aetna, Anthem, Blue Cross Blue Shield, Cigna, Medicare, Medicaid, VSP, and many more. Please call our office to verify your specific plan coverage.</p>
+    <h3>Payment Options</h3><p>We accept cash, personal checks, and all major credit cards including Visa, Mastercard, American Express, and Discover.</p>`},
+  newpatient:{title:"New Patient Information",icon:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/>',
+    body:`<h3>What to Bring</h3><ul><li>Photo identification (driver's license or state ID)</li><li>Insurance card(s) — both medical and vision if applicable</li><li>List of current medications and dosages</li><li>Previous eye care records or prescriptions if available</li><li>Referral form from your primary care physician (if required by your insurance)</li></ul>
+    <h3>What to Expect</h3><p>Your first visit will typically include a comprehensive eye examination, which may involve dilation of your pupils. If your eyes are dilated, your vision may be blurry for a few hours afterward, so please arrange for transportation if needed.</p>
+    <h3>Appointment Duration</h3><p>Please arrive 15 minutes before your scheduled appointment time to complete any necessary paperwork. A comprehensive exam typically takes 1–2 hours depending on the tests required.</p>`},
+  vsp:{title:"Enroll in VSP",icon:'<path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/>',
+    body:`<h3>What is VSP?</h3><p>VSP (Vision Service Plan) is one of the nation's largest vision insurance providers, offering comprehensive vision benefits that cover eye exams, glasses, and contact lenses.</p>
+    <h3>Benefits of VSP</h3><ul><li>Annual comprehensive eye exams</li><li>Allowances for frames and lenses</li><li>Contact lens benefits</li><li>Discounts on lens enhancements</li><li>Low copays</li></ul>
+    <h3>How to Enroll</h3><p>If you're interested in enrolling in VSP or would like to learn how to use your existing VSP benefits at InSight Vision Center, please call our office at (559) 449-5050. Our team will be happy to assist you with enrollment and explain your coverage options.</p>`},
+  portal:{title:"Patient Portal",icon:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>',
+    body:`<h3>Access Your Health Information</h3><p>Our secure Patient Portal gives you 24/7 online access to manage your eye care from anywhere.</p>
+    <h3>Portal Features</h3><ul><li>View your medical records and visit summaries</li><li>Access test results and diagnostic reports</li><li>Request prescription refills</li><li>Send secure messages to your care team</li><li>Update your personal and insurance information</li><li>View and manage upcoming appointments</li></ul>
+    <h3>Getting Started</h3><p>To access the Patient Portal, ask our front desk staff to set up your account at your next visit, or call us at (559) 449-5050 for assistance. You'll receive login credentials via email.</p>`},
+  blog:{title:"Blog & News",icon:'<path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>',
+    body:`<h3>Latest from InSight Vision Center</h3>
+    <h3>How Long Do IOL Lenses Last After Cataract Surgery?</h3><p>Intraocular lenses (IOLs) used in cataract surgery are designed to last a lifetime and do not wear out. Most patients do not need IOL replacement, as these lenses are made from durable materials like silicone or acrylic.</p>
+    <h3>LASIK vs. Cataract Surgery: Understanding the Difference</h3><p>While both procedures improve vision, LASIK reshapes the cornea to correct refractive errors, while cataract surgery replaces the clouded natural lens with an artificial one. Learn which option is right for you.</p>
+    <h3>Floaters After Cataract Surgery: Causes and Treatment</h3><p>Seeing floaters after cataract surgery is common and usually temporary. Learn about the causes, when to be concerned, and available treatment options.</p>
+    <h3>LASIK Surgery vs. Glasses</h3><p>LASIK provides long-term vision correction and freedom from daily eyewear. Glasses are non-surgical, adjustable, and safe for almost everyone. Active lifestyles often favor LASIK, while glasses offer flexibility.</p>`},
+  privacy:{title:"Privacy Policy",icon:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>',
+    body:`<h3>Your Privacy Matters</h3><p>InSight Vision Center is committed to protecting the privacy and security of your personal health information in compliance with HIPAA (Health Insurance Portability and Accountability Act) regulations.</p>
+    <h3>Information We Collect</h3><p>We collect personal information necessary to provide you with quality eye care, including your name, contact information, medical history, insurance details, and clinical records.</p>
+    <h3>How We Use Your Information</h3><ul><li>To provide and coordinate your eye care treatment</li><li>To process insurance claims and billing</li><li>To communicate with you about appointments and care</li><li>To comply with legal and regulatory requirements</li></ul>
+    <p>We do not sell your personal information to third parties. For questions about our privacy practices, please contact us at (559) 449-5050 or info@insightvisioncenter.com.</p>`},
+  security:{title:"Security Policy",icon:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+    body:`<h3>Protecting Your Information</h3><p>InSight Vision Center implements industry-standard security measures to protect your personal and health information.</p>
+    <h3>Our Security Measures</h3><ul><li>Encrypted data transmission for all electronic communications</li><li>Secure, access-controlled electronic health records</li><li>Regular security audits and staff training</li><li>Physical security of paper records and office facilities</li><li>Strict access controls limiting who can view patient data</li></ul>
+    <p>If you have concerns about the security of your information, please contact our office at (559) 449-5050.</p>`},
+  nondiscrimination:{title:"Nondiscrimination Statement",icon:'<circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/>',
+    body:`<h3>Commitment to Equal Care</h3><p>InSight Vision Center complies with applicable federal civil rights laws and does not discriminate on the basis of race, color, national origin, age, disability, or sex.</p>
+    <p>We provide free aids and services to people with disabilities and free language services to people whose primary language is not English, including qualified sign language interpreters and written information in other languages.</p>
+    <h3>Filing a Complaint</h3><p>If you believe that InSight Vision Center has failed to provide these services or discriminated in another way, you can file a grievance by contacting our office at (559) 449-5050 or info@insightvisioncenter.com.</p>`}
+};
+function openResModal(key){
+  const r=resourceContent[key];
+  let html=`<button class="modal-close" onclick="closeModal()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="modal-hero svc-modal-hero"><div class="svc-modal-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${r.icon}</svg></div><h2>${r.title}</h2></div>`;
+  html+=`<div class="modal-body">${r.body}</div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('active');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+// VIDEOS
+const videos=[
+{id:"6OkcVVZPHv8",title:"History of InSight Vision Center",desc:"Learn about our practice's journey from 1977 to today — serving the Central Valley for over 45 years.",subtitle:'Our Story'},
+{id:"ktQRHgmLDYs",title:"Why We Need Glasses",desc:"Understanding how the eye works and why refractive errors like nearsightedness and farsightedness occur.",subtitle:'Eye Education'},
+{id:"SFgdL9Du3Hs",title:"How LASIK Works",desc:"A step-by-step look at the LASIK procedure — how the excimer laser reshapes your cornea for clear vision.",subtitle:'LASIK Explained'},
+{id:"2dCWegFXRsI",title:"LASIK Patient Candidacy",desc:"Find out if you're a good candidate for LASIK surgery and what factors our doctors evaluate.",subtitle:'Am I a Candidate?'},
+{id:"iLTK2km-Jlo",title:"The LASIK Process",desc:"What to expect before, during, and after your LASIK procedure at InSight Vision Center.",subtitle:'Your LASIK Journey'},
+{id:"uLBwTqH-Fj4",title:"LASIK Affordability",desc:"Flexible payment options and financing that make LASIK accessible — starting at $2,095 per eye.",subtitle:'Financing Options'}
+];
+const thumbSvgs=[
+// 0: History — building skyline with timeline
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th0" x1="0" y1="0" x2=".3" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#071525"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#th0)"/>
+<circle cx="260" cy="40" r="50" fill="rgba(46,127,207,.06)"/>
+<circle cx="50" cy="150" r="70" fill="rgba(212,167,66,.04)"/>
+<rect x="40" y="95" width="28" height="55" rx="2" fill="rgba(93,163,232,.12)" stroke="rgba(93,163,232,.2)" stroke-width=".8"/>
+<rect x="45" y="100" width="6" height="6" rx="1" fill="rgba(93,163,232,.2)"/><rect x="55" y="100" width="6" height="6" rx="1" fill="rgba(93,163,232,.2)"/>
+<rect x="45" y="112" width="6" height="6" rx="1" fill="rgba(93,163,232,.15)"/><rect x="55" y="112" width="6" height="6" rx="1" fill="rgba(93,163,232,.15)"/>
+<rect x="80" y="70" width="36" height="80" rx="2" fill="rgba(93,163,232,.18)" stroke="rgba(93,163,232,.25)" stroke-width=".8"/>
+<rect x="86" y="76" width="7" height="7" rx="1" fill="rgba(93,163,232,.25)"/><rect x="97" y="76" width="7" height="7" rx="1" fill="rgba(93,163,232,.25)"/>
+<rect x="86" y="89" width="7" height="7" rx="1" fill="rgba(93,163,232,.2)"/><rect x="97" y="89" width="7" height="7" rx="1" fill="rgba(93,163,232,.2)"/>
+<rect x="86" y="102" width="7" height="7" rx="1" fill="rgba(93,163,232,.15)"/><rect x="97" y="102" width="7" height="7" rx="1" fill="rgba(93,163,232,.15)"/>
+<rect x="130" y="55" width="42" height="95" rx="3" fill="rgba(93,163,232,.22)" stroke="rgba(93,163,232,.3)" stroke-width="1"/>
+<rect x="137" y="62" width="8" height="8" rx="1" fill="rgba(93,163,232,.3)"/><rect x="149" y="62" width="8" height="8" rx="1" fill="rgba(93,163,232,.3)"/>
+<rect x="137" y="76" width="8" height="8" rx="1" fill="rgba(93,163,232,.25)"/><rect x="149" y="76" width="8" height="8" rx="1" fill="rgba(93,163,232,.25)"/>
+<rect x="137" y="90" width="8" height="8" rx="1" fill="rgba(93,163,232,.2)"/><rect x="149" y="90" width="8" height="8" rx="1" fill="rgba(93,163,232,.2)"/>
+<rect x="137" y="104" width="8" height="8" rx="1" fill="rgba(93,163,232,.15)"/><rect x="149" y="104" width="8" height="8" rx="1" fill="rgba(93,163,232,.15)"/>
+<line x1="195" y1="150" x2="295" y2="150" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/>
+<circle cx="200" cy="150" r="4" fill="rgba(93,163,232,.4)"/><text x="194" y="143" fill="rgba(255,255,255,.3)" font-size="8" font-family="sans-serif">1977</text>
+<circle cx="235" cy="150" r="3" fill="rgba(93,163,232,.3)"/><text x="229" y="143" fill="rgba(255,255,255,.2)" font-size="7" font-family="sans-serif">2001</text>
+<circle cx="265" cy="150" r="3" fill="rgba(93,163,232,.3)"/><text x="259" y="143" fill="rgba(255,255,255,.2)" font-size="7" font-family="sans-serif">2012</text>
+<circle cx="290" cy="150" r="5" fill="rgba(232,195,106,.5)"/><text x="281" y="143" fill="rgba(232,195,106,.4)" font-size="8" font-family="sans-serif">Today</text>
+<text x="195" y="95" fill="rgba(255,255,255,.15)" font-size="32" font-weight="700" font-family="serif">45+</text>
+<text x="195" y="112" fill="rgba(255,255,255,.1)" font-size="9" font-family="sans-serif" letter-spacing="2">YEARS</text>
+<text x="16" y="24" fill="rgba(232,195,106,.45)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">OUR STORY</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(232,195,106,.3)"/>
+</svg>`,
+// 1: Why We Need Glasses — eye cross-section with light rays
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071525"/><stop offset="100%" stop-color="#0e2d55"/></linearGradient>
+<radialGradient id="iris1" cx=".4" cy=".4"><stop offset="0%" stop-color="#5da3e8"/><stop offset="60%" stop-color="#2e7fcf"/><stop offset="100%" stop-color="#1a4a8a"/></radialGradient></defs>
+<rect width="320" height="180" fill="url(#th1)"/>
+<circle cx="280" cy="30" r="60" fill="rgba(93,163,232,.04)"/>
+<circle cx="30" cy="160" r="50" fill="rgba(212,167,66,.03)"/>
+<ellipse cx="160" cy="90" rx="80" ry="52" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+<ellipse cx="160" cy="90" rx="80" ry="52" fill="rgba(255,255,255,.02)"/>
+<circle cx="160" cy="90" r="36" fill="url(#iris1)" opacity=".6"/>
+<circle cx="160" cy="90" r="36" fill="none" stroke="rgba(93,163,232,.35)" stroke-width="1.5"/>
+<circle cx="160" cy="90" r="15" fill="#071525" stroke="rgba(0,0,0,.3)" stroke-width="1"/>
+<circle cx="152" cy="82" r="5" fill="rgba(255,255,255,.25)" filter="blur(1px)"/>
+<circle cx="148" cy="88" r="2" fill="rgba(255,255,255,.15)"/>
+<line x1="20" y1="60" x2="124" y2="90" stroke="rgba(232,195,106,.2)" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="20" y1="90" x2="124" y2="90" stroke="rgba(232,195,106,.3)" stroke-width="1.5"/>
+<line x1="20" y1="120" x2="124" y2="90" stroke="rgba(232,195,106,.2)" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M196 90 Q230 70 270 50" stroke="rgba(93,163,232,.15)" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<path d="M196 90 Q230 90 270 90" stroke="rgba(93,163,232,.25)" stroke-width="1.5" fill="none"/>
+<path d="M196 90 Q230 110 270 130" stroke="rgba(93,163,232,.15)" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<rect x="268" y="45" width="30" height="90" rx="3" fill="none" stroke="rgba(93,163,232,.15)" stroke-width="1"/>
+<text x="16" y="24" fill="rgba(93,163,232,.45)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">EYE EDUCATION</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(93,163,232,.3)"/>
+<text x="16" y="168" fill="rgba(255,255,255,.12)" font-size="8" font-family="sans-serif">How the eye focuses light</text>
+</svg>`,
+// 2: How LASIK Works — cornea with laser beam detail
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#154275"/></linearGradient>
+<linearGradient id="beam2" x1=".5" y1="0" x2=".5" y2="1"><stop offset="0%" stop-color="rgba(232,195,106,.8)"/><stop offset="100%" stop-color="rgba(232,195,106,0)"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#th2)"/>
+<circle cx="50" cy="50" r="80" fill="rgba(46,127,207,.04)"/>
+<path d="M100 90 Q160 40 220 90 Q160 140 100 90Z" fill="rgba(93,163,232,.08)" stroke="rgba(93,163,232,.2)" stroke-width="1.5"/>
+<circle cx="160" cy="90" r="32" fill="rgba(93,163,232,.15)" stroke="rgba(93,163,232,.3)" stroke-width="1"/>
+<circle cx="160" cy="90" r="14" fill="rgba(7,21,37,.5)"/>
+<circle cx="154" cy="84" r="4" fill="rgba(255,255,255,.2)"/>
+<path d="M130 58 Q145 50 160 58" fill="none" stroke="rgba(232,195,106,.5)" stroke-width="2"/>
+<rect x="152" y="18" width="16" height="34" rx="3" fill="rgba(232,195,106,.08)" stroke="rgba(232,195,106,.25)" stroke-width="1"/>
+<circle cx="160" cy="28" r="3" fill="rgba(232,195,106,.4)"/>
+<line x1="160" y1="52" x2="160" y2="62" stroke="rgba(232,195,106,.7)" stroke-width="3"/>
+<line x1="160" y1="52" x2="160" y2="68" stroke="rgba(232,195,106,.3)" stroke-width="8"/>
+<line x1="155" y1="52" x2="157" y2="64" stroke="rgba(232,195,106,.25)" stroke-width="1"/>
+<line x1="165" y1="52" x2="163" y2="64" stroke="rgba(232,195,106,.25)" stroke-width="1"/>
+<circle cx="160" cy="68" r="6" fill="rgba(232,195,106,.1)"/>
+<circle cx="160" cy="68" r="3" fill="rgba(232,195,106,.2)"/>
+<path d="M245 65 L290 65 L290 115 L245 115 Z" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width=".8" rx="3"/>
+<text x="252" y="80" fill="rgba(255,255,255,.2)" font-size="7" font-family="sans-serif">Before</text>
+<circle cx="267" cy="92" r="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.1)" stroke-width=".5"/>
+<path d="M259 92 Q263 86 267 92 Q271 86 275 92" fill="none" stroke="rgba(255,255,255,.15)" stroke-width=".8"/>
+<text x="16" y="24" fill="rgba(232,195,106,.5)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">LASIK EXPLAINED</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(232,195,106,.35)"/>
+<text x="16" y="168" fill="rgba(255,255,255,.12)" font-size="8" font-family="sans-serif">Excimer laser reshaping the cornea</text>
+</svg>`,
+// 3: Candidacy — person with checklist
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a4a8a"/><stop offset="100%" stop-color="#071525"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#th3)"/>
+<circle cx="280" cy="140" r="70" fill="rgba(93,163,232,.04)"/>
+<circle cx="100" cy="80" r="30" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+<circle cx="100" cy="70" r="14" fill="rgba(93,163,232,.2)" stroke="rgba(93,163,232,.3)" stroke-width="1"/>
+<path d="M78 108 a22 22 0 0144 0" fill="rgba(93,163,232,.15)" stroke="rgba(93,163,232,.2)" stroke-width="1"/>
+<circle cx="100" cy="66" r="5" fill="rgba(93,163,232,.12)"/>
+<line x1="92" y1="58" x2="88" y2="52" stroke="rgba(93,163,232,.15)" stroke-width="1"/>
+<line x1="108" y1="58" x2="112" y2="52" stroke="rgba(93,163,232,.15)" stroke-width="1"/>
+<path d="M140 60 Q160 48 180 60" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="185" y="48" width="110" height="95" rx="6" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+<text x="200" y="66" fill="rgba(255,255,255,.25)" font-size="9" font-weight="600" font-family="sans-serif">Candidacy Checklist</text>
+<line x1="200" y1="72" x2="278" y2="72" stroke="rgba(255,255,255,.06)" stroke-width=".5"/>
+<rect x="200" y="80" width="12" height="12" rx="2" fill="none" stroke="rgba(93,163,232,.3)" stroke-width="1"/>
+<path d="M203 86 L206 89 L210 83" stroke="rgba(93,163,232,.5)" stroke-width="1.5" fill="none"/>
+<text x="218" y="90" fill="rgba(255,255,255,.18)" font-size="8" font-family="sans-serif">Age 18+</text>
+<rect x="200" y="97" width="12" height="12" rx="2" fill="none" stroke="rgba(93,163,232,.3)" stroke-width="1"/>
+<path d="M203 103 L206 106 L210 100" stroke="rgba(93,163,232,.5)" stroke-width="1.5" fill="none"/>
+<text x="218" y="107" fill="rgba(255,255,255,.18)" font-size="8" font-family="sans-serif">Stable vision</text>
+<rect x="200" y="114" width="12" height="12" rx="2" fill="none" stroke="rgba(232,195,106,.3)" stroke-width="1"/>
+<path d="M203 120 L206 123 L210 117" stroke="rgba(232,195,106,.5)" stroke-width="1.5" fill="none"/>
+<text x="218" y="124" fill="rgba(255,255,255,.18)" font-size="8" font-family="sans-serif">Healthy cornea</text>
+<text x="16" y="24" fill="rgba(93,163,232,.45)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">AM I A CANDIDATE?</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(93,163,232,.3)"/>
+</svg>`,
+// 4: The LASIK Process — 3-stage journey
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071525"/><stop offset="100%" stop-color="#1a4a8a"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#th4)"/>
+<circle cx="300" cy="40" r="60" fill="rgba(46,127,207,.04)"/>
+<path d="M55 100 C100 100 100 100 160 100 C220 100 220 100 265 100" stroke="rgba(255,255,255,.08)" stroke-width="2" fill="none"/>
+<path d="M55 100 C100 100 100 100 160 100" stroke="rgba(93,163,232,.25)" stroke-width="2" fill="none"/>
+<circle cx="55" cy="100" r="26" fill="rgba(93,163,232,.1)" stroke="rgba(93,163,232,.25)" stroke-width="1.5"/>
+<rect x="44" y="88" width="22" height="16" rx="2" fill="rgba(93,163,232,.15)" stroke="rgba(93,163,232,.25)" stroke-width=".8"/>
+<line x1="48" y1="93" x2="62" y2="93" stroke="rgba(255,255,255,.15)" stroke-width=".8"/>
+<line x1="48" y1="97" x2="58" y2="97" stroke="rgba(255,255,255,.1)" stroke-width=".8"/>
+<text x="40" y="138" fill="rgba(255,255,255,.2)" font-size="8" font-weight="600" font-family="sans-serif">Consult</text>
+<circle cx="160" cy="100" r="26" fill="rgba(232,195,106,.1)" stroke="rgba(232,195,106,.25)" stroke-width="1.5"/>
+<circle cx="160" cy="95" r="10" fill="rgba(93,163,232,.2)"/><circle cx="160" cy="95" r="4" fill="rgba(7,21,37,.4)"/>
+<line x1="160" y1="80" x2="160" y2="86" stroke="rgba(232,195,106,.5)" stroke-width="2"/>
+<text x="140" y="138" fill="rgba(255,255,255,.2)" font-size="8" font-weight="600" font-family="sans-serif">Procedure</text>
+<circle cx="265" cy="100" r="26" fill="rgba(93,163,232,.1)" stroke="rgba(93,163,232,.25)" stroke-width="1.5"/>
+<path d="M255 100 L262 107 L278 91" stroke="rgba(93,163,232,.45)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="245" y="138" fill="rgba(255,255,255,.2)" font-size="8" font-weight="600" font-family="sans-serif">Recovery</text>
+<text x="50" y="68" fill="rgba(93,163,232,.35)" font-size="11" font-weight="700" font-family="sans-serif">01</text>
+<text x="155" y="68" fill="rgba(232,195,106,.35)" font-size="11" font-weight="700" font-family="sans-serif">02</text>
+<text x="260" y="68" fill="rgba(93,163,232,.35)" font-size="11" font-weight="700" font-family="sans-serif">03</text>
+<text x="16" y="24" fill="rgba(232,195,106,.45)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">YOUR LASIK JOURNEY</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(232,195,106,.3)"/>
+</svg>`,
+// 5: Affordability — price tag with savings
+`<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="th5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2d55"/><stop offset="100%" stop-color="#071525"/></linearGradient></defs>
+<rect width="320" height="180" fill="url(#th5)"/>
+<circle cx="60" cy="140" r="60" fill="rgba(212,167,66,.04)"/>
+<circle cx="280" cy="50" r="50" fill="rgba(93,163,232,.03)"/>
+<circle cx="120" cy="85" r="42" fill="rgba(232,195,106,.06)" stroke="rgba(232,195,106,.12)" stroke-width="1.5"/>
+<circle cx="120" cy="85" r="28" fill="rgba(232,195,106,.08)" stroke="rgba(232,195,106,.2)" stroke-width="1"/>
+<text x="106" y="96" fill="rgba(232,195,106,.6)" font-size="30" font-weight="700" font-family="serif">$</text>
+<rect x="185" y="52" width="115" height="22" rx="4" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width=".8"/>
+<text x="195" y="67" fill="rgba(255,255,255,.25)" font-size="9" font-family="sans-serif">$2,095</text>
+<text x="245" y="67" fill="rgba(255,255,255,.12)" font-size="8" font-family="sans-serif">per eye</text>
+<rect x="185" y="82" width="115" height="14" rx="3" fill="rgba(93,163,232,.08)"/>
+<rect x="185" y="82" width="75" height="14" rx="3" fill="rgba(93,163,232,.2)"/>
+<text x="192" y="92" fill="rgba(255,255,255,.3)" font-size="7" font-family="sans-serif">CareCredit Available</text>
+<rect x="185" y="103" width="115" height="14" rx="3" fill="rgba(232,195,106,.06)"/>
+<rect x="185" y="103" width="90" height="14" rx="3" fill="rgba(232,195,106,.15)"/>
+<text x="192" y="113" fill="rgba(255,255,255,.3)" font-size="7" font-family="sans-serif">Flexible Payments</text>
+<rect x="185" y="124" width="115" height="14" rx="3" fill="rgba(93,163,232,.06)"/>
+<rect x="185" y="124" width="60" height="14" rx="3" fill="rgba(93,163,232,.15)"/>
+<text x="192" y="134" fill="rgba(255,255,255,.3)" font-size="7" font-family="sans-serif">Insurance</text>
+<text x="16" y="24" fill="rgba(232,195,106,.45)" font-size="9" font-weight="700" font-family="sans-serif" letter-spacing="2">FINANCING OPTIONS</text>
+<rect x="16" y="30" width="24" height="1.5" rx=".75" fill="rgba(232,195,106,.3)"/>
+<text x="16" y="168" fill="rgba(255,255,255,.12)" font-size="8" font-family="sans-serif">Making clear vision affordable</text>
+</svg>`
+];
+function renderGallery(){
+  const g=document.getElementById('galleryGrid');
+  g.innerHTML=videos.map((v,i)=>{
+    return `<div class="vid-card anim-up" onclick="openVidModal(${i})">
+      <div class="vid-thumb">${thumbSvgs[i]}<div class="vid-play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div></div>
+      <div class="vid-info"><h3>${v.title}</h3><p>${v.subtitle}</p></div>
+    </div>`;
+  }).join('');
+}
+function openVidModal(i){
+  const v=videos[i];
+  let html=`<button class="modal-close" onclick="closeModal()" style="z-index:10;background:rgba(0,0,0,.5)"><svg viewBox="0 0 24 24" style="stroke:#fff"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="vid-modal-body"><div class="vid-embed"><iframe src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0" allow="autoplay;encrypted-media" allowfullscreen></iframe></div>`;
+  html+=`<div class="vid-desc"><h2>${v.title}</h2><p>${v.desc}</p></div></div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+
+// BLOG POSTS
+const blogPosts=[
+{title:"How Long Do IOL Lenses Last After Cataract Eye Surgery?",date:"March 23, 2026",
+ body:`<p>Intraocular lenses (IOLs) used in cataract surgery are designed to last a lifetime and do not wear out. Most patients do not need IOL replacement, as these lenses are made from durable materials like silicone or acrylic.</p>
+ <h3>What Are IOLs?</h3><p>During cataract surgery, the clouded natural lens is removed and replaced with an artificial intraocular lens (IOL). These lenses are made from biocompatible materials that are designed to remain stable inside the eye indefinitely.</p>
+ <h3>Types of IOLs We Offer</h3><ul><li><strong>Monofocal lenses</strong> — Correct vision at one distance (usually far)</li><li><strong>Multifocal lenses</strong> — Provide clear vision at multiple distances</li><li><strong>Toric lenses</strong> — Correct astigmatism along with cataracts</li><li><strong>Accommodative lenses</strong> — Use the eye's natural muscles to adjust focus</li></ul>
+ <h3>Do IOLs Ever Need to Be Replaced?</h3><p>In rare cases, an IOL may need to be repositioned or exchanged — for example, if it shifts out of position or if a patient develops a reaction to the lens material. However, this is uncommon and the vast majority of patients enjoy clear vision for life after cataract surgery.</p>
+ <h3>Posterior Capsule Opacification</h3><p>Some patients develop a clouding of the membrane behind the IOL months or years after surgery. This is easily treated with a quick YAG laser capsulotomy procedure in our office — it takes just a few minutes and restores clear vision immediately.</p>`},
+{title:"LASIK vs. Cataract Surgery: Understanding the Difference",date:"March 16, 2026",
+ body:`<p>While both LASIK and cataract surgery improve vision, they address fundamentally different problems and work on different parts of the eye.</p>
+ <h3>LASIK Surgery</h3><p>LASIK reshapes the cornea (the clear front surface of the eye) using an excimer laser to correct refractive errors — nearsightedness, farsightedness, and astigmatism. It is an elective procedure for patients who want freedom from glasses or contact lenses. LASIK is best suited for patients aged 18+ with stable vision.</p>
+ <h3>Cataract Surgery</h3><p>Cataract surgery removes the eye's clouded natural lens and replaces it with a clear artificial lens (IOL). Cataracts develop as part of the aging process and cause progressively blurred vision. Surgery is recommended when cataracts interfere with daily activities.</p>
+ <h3>Key Differences</h3><ul><li><strong>Location:</strong> LASIK works on the cornea; cataract surgery replaces the lens inside the eye</li><li><strong>Purpose:</strong> LASIK corrects refractive errors; cataract surgery restores vision lost to lens clouding</li><li><strong>Age:</strong> LASIK is typically for younger patients; cataracts are more common after age 60</li><li><strong>Reversibility:</strong> LASIK reshapes tissue permanently; cataract surgery implants an artificial lens</li></ul>
+ <p>Both procedures are performed at InSight Vision Center. Our doctors will help determine which option is right for your specific vision needs.</p>`},
+{title:"Floaters After Cataract Surgery: Causes and Treatment",date:"March 13, 2026",
+ body:`<p>Seeing floaters after cataract surgery is a common experience and is usually not a cause for concern. Here's what you need to know about why they occur and when to seek attention.</p>
+ <h3>Why Do Floaters Appear After Surgery?</h3><p>Floaters are tiny clumps of protein (collagen) suspended in the vitreous gel inside your eye. After cataract surgery, your vision becomes much clearer, which can make pre-existing floaters more noticeable. The surgery itself doesn't typically create new floaters — it simply reveals ones that were hidden behind the cloudy cataract.</p>
+ <h3>Are They Normal?</h3><p>In most cases, yes. Mild floaters that drift slowly and are more visible in bright light are generally harmless. They often become less noticeable over weeks to months as your brain adapts.</p>
+ <h3>When to Seek Immediate Care</h3><ul><li>A sudden shower of new floaters</li><li>Flashes of light in your peripheral vision</li><li>A shadow or curtain appearing across your visual field</li><li>Significant vision changes</li></ul>
+ <p>These symptoms could indicate a retinal tear or detachment and require prompt evaluation. If you experience any of these after cataract surgery, contact InSight Vision Center immediately at (559) 449-5050.</p>`},
+{title:"LASIK Surgery vs. Glasses: Which One Fits Your Vision & Lifestyle?",date:"February 23, 2026",
+ body:`<p>Choosing between LASIK and glasses depends on your lifestyle, budget, and vision goals. Here's a comprehensive comparison to help you decide.</p>
+ <h3>LASIK Advantages</h3><ul><li>Long-term vision correction — most patients achieve 20/20 or better</li><li>Freedom from daily eyewear maintenance</li><li>Ideal for active lifestyles and sports</li><li>One-time procedure with lasting results</li></ul>
+ <h3>Glasses Advantages</h3><ul><li>Non-surgical and completely reversible</li><li>Easy to update prescriptions as vision changes</li><li>No surgical risks involved</li><li>Can be a fashion accessory</li></ul>
+ <h3>Cost Comparison</h3><p>LASIK costs more upfront (starting at $2,095 per eye at InSight Vision Center), but eliminates ongoing expenses for frames, lenses, and contact supplies. Over 10–20 years, LASIK often proves more economical than glasses and contacts combined.</p>
+ <p>We offer flexible financing through CareCredit and other payment plans. Schedule a free LASIK consultation to find out if you're a candidate.</p>`},
+{title:"How Long Will My Vision Be Blurry After LASIK?",date:"February 10, 2026",
+ body:`<p>One of the most common questions patients ask is how long their vision will be blurry after LASIK. The good news is that most patients notice a dramatic improvement within the first 24 hours.</p>
+ <h3>Typical Recovery Timeline</h3><ul><li><strong>First few hours:</strong> Vision may be hazy, watery, or slightly blurry. Rest with eyes closed is recommended.</li><li><strong>Day 1:</strong> Most patients see clearly enough to drive and return to normal activities</li><li><strong>Week 1:</strong> Vision continues to sharpen. Mild dryness and light sensitivity are normal.</li><li><strong>1–3 months:</strong> Vision stabilizes fully as the cornea completes healing</li></ul>
+ <h3>Factors That Affect Recovery</h3><p>Your recovery timeline can be influenced by the severity of your prescription, your age, corneal thickness, and how well you follow post-operative care instructions.</p>
+ <h3>Post-Op Care Tips</h3><ul><li>Use prescribed eye drops as directed</li><li>Avoid rubbing your eyes for at least 2 weeks</li><li>Wear sunglasses outdoors</li><li>Skip swimming and hot tubs for 2 weeks</li><li>Attend all follow-up appointments</li></ul>
+ <p>At InSight Vision Center, our follow-up care for LASIK surgery is one of a kind — we are here for you whenever you need us.</p>`}
+];
+function openBlogModal(i){
+  const b=blogPosts[i];
+  let html=`<button class="modal-close" onclick="closeModal()"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>`;
+  html+=`<div class="modal-hero svc-modal-hero"><div class="svc-modal-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div><h2>${b.title}</h2><p style="font-size:.82rem;color:var(--gray-400);margin-top:.3rem">${b.date}</p></div>`;
+  html+=`<div class="modal-body">${b.body}</div>`;
+  document.getElementById('modalContent').innerHTML=html;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+
+// NAV
+function smoothNav(e,id){e.preventDefault();document.getElementById(id).scrollIntoView({behavior:'smooth'});document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));e.target.classList.add('active')}
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>30)});
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+const sectionIds=['hero','services','doctors','about','testimonials','resources','gallery','bulletin','locations'];
+const secObs=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){document.querySelectorAll('.nav-links a').forEach(a=>{a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id)})}})},{threshold:.2});
+sectionIds.forEach(id=>{const el=document.getElementById(id);if(el)secObs.observe(el)});
+const animObs=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');animObs.unobserve(entry.target)}})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+
+// INIT
+renderServices();renderDoctors();renderGallery();
+setTimeout(()=>{document.querySelectorAll('.anim-up').forEach(el=>animObs.observe(el))},100);
+</script>
+</body>
+</html>
